@@ -221,6 +221,16 @@ ul{margin:0; padding:0; list-style:none}
 .offer .btn{height:62px; padding:0 42px; font-size:18px}
 .offer .alt{margin-top:18px; font-size:14px; color:#A9BBD4}
 .offer .alt a{color:#fff; text-decoration:underline; text-underline-offset:4px; font-weight:700}
+.offer .osub{max-width:760px; margin:16px auto 0; color:#C4D2E6; font-size:16px; line-height:1.9}
+.offer .pkg{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin:34px auto 0; max-width:1010px; text-align:start}
+.offer .pk{position:relative; background:rgba(255,255,255,.06); border:1px solid rgba(231,199,102,.32); border-radius:16px; padding:24px 22px 22px}
+.offer .pkn{position:absolute; inset-block-start:14px; inset-inline-end:18px; font-size:12px; font-weight:900; letter-spacing:1.5px; color:rgba(231,199,102,.5)}
+.offer .pki{width:44px; height:44px; border-radius:12px; background:rgba(231,199,102,.15); color:var(--gold-2); display:grid; place-items:center; margin-bottom:14px}
+.offer .pk b{display:block; font-size:17.5px; color:#fff; margin-bottom:6px}
+.offer .pk .pd{display:block; font-size:13.8px; color:#B9C9DF; line-height:1.8}
+.offer .pkgbonus{max-width:1010px; margin:14px auto 0; padding:14px 20px; border-radius:12px; background:rgba(231,199,102,.1); border:1px dashed rgba(231,199,102,.42); font-size:14.5px; color:#EAD9A6; font-weight:700}
+.offer .pkgbonus .dot{opacity:.5; margin:0 8px}
+.offer .pkg + .btn{margin-top:32px}
 
 /* ---------- proof ---------- */
 .proof{background:var(--cream)}
@@ -246,7 +256,10 @@ ul{margin:0; padding:0; list-style:none}
 .quote .who span{display:block; font-size:12.5px; color:var(--muted-2); font-weight:600}
 .quote .tag{position:absolute; inset-block-start:18px; inset-inline-end:22px; font-size:11px; font-weight:800; color:var(--gold); background:#FBF4DF; border:1px solid var(--gold-soft); padding:3px 10px; border-radius:20px}
 .stats{display:grid; grid-template-columns:repeat(4,1fr); gap:18px; margin-top:34px}
-.stats.three{grid-template-columns:repeat(3,1fr)}
+.stat.rate{background:linear-gradient(150deg,#0A1E3C,#163A63); border-color:#163A63}
+.stat.rate b{color:var(--gold-2)}
+.stat.rate span{color:#BFD0E6}
+.stat-note{font-size:12.5px; color:var(--muted-2); margin-top:12px; font-weight:600}
 .stat{background:#fff; border:1px solid var(--line); border-radius:var(--r); padding:22px 18px; text-align:center}
 .stat b{display:block; white-space:nowrap; font-size:27px; font-weight:900; color:var(--navy); letter-spacing:-.5px}
 .stat b .u{color:var(--gold); font-size:15px}
@@ -277,7 +290,8 @@ ul{margin:0; padding:0; list-style:none}
 
 /* ---------- track ---------- */
 .track{background:var(--cream)}
-.tgrid{display:grid; grid-template-columns:repeat(3,1fr); gap:22px}
+.tgrid{display:grid; grid-template-columns:repeat(4,1fr); gap:16px}
+.tgrid .tcard{padding:28px 22px}
 .tcard{background:#fff; border:1px solid var(--line); border-radius:var(--r-lg); padding:32px 28px; display:flex; flex-direction:column; position:relative}
 .tcard.current{border-color:var(--gold); box-shadow:0 20px 46px rgba(201,162,39,.16)}
 .tcard .badge{align-self:flex-start; font-size:11.5px; font-weight:900; letter-spacing:.3px; padding:5px 12px; border-radius:20px; background:#F2F4F8; color:#5C6B80; border:1px solid #E4E8EF; margin-bottom:18px}
@@ -291,6 +305,8 @@ ul{margin:0; padding:0; list-style:none}
 .tcard .btn{margin-top:auto; width:100%}
 .tcard .spacer{height:22px}
 .tcard.muted{background:#FCFBF7}
+.tcard.rev{background:#FFFDF5; border-color:#E6D9AE}
+.tcard.rev .badge{background:#FBF4DF; color:#8A6D1F; border-color:var(--gold-soft)}
 
 
 /* ---------- faq ---------- */
@@ -346,7 +362,7 @@ footer .btm{margin-top:52px; border-top:1px solid rgba(255,255,255,.1); padding:
   .nav{display:none}
   .burger{display:flex}
   .fgrid{grid-template-columns:repeat(2,1fr)}
-  .tgrid{grid-template-columns:1fr}
+  .tgrid{grid-template-columns:repeat(2,1fr)}
   .quotes{grid-template-columns:1fr}
   .stats{grid-template-columns:repeat(2,1fr)}
   footer .cols{grid-template-columns:1fr 1fr}
@@ -359,6 +375,7 @@ footer .btm{margin-top:52px; border-top:1px solid rgba(255,255,255,.1); padding:
   .stage{min-height:auto; order:2}
   .lead .grid{grid-template-columns:1fr}
   .offer .inner{padding:48px 24px}
+  .offer .pkg{grid-template-columns:1fr}
   .wide-band{flex-direction:column; align-items:flex-start; text-align:start}
   .wide-band .btn{margin-inline-start:0; width:100%}
   .trust ul{grid-template-columns:repeat(2,1fr)}
@@ -366,10 +383,11 @@ footer .btm{margin-top:52px; border-top:1px solid rgba(255,255,255,.1); padding:
   .trust li:nth-child(3),.trust li:nth-child(4){border-top:1px solid var(--line)}
 }
 @media (max-width:640px){
-  .stats.three{grid-template-columns:1fr; gap:10px}
-  .stats.three .stat{padding:14px 18px; display:flex; align-items:center; justify-content:space-between; gap:14px; text-align:start}
-  .stats.three .stat b{font-size:23px}
-  .stats.three .stat span{margin-top:0; text-align:start}
+  .stats{grid-template-columns:1fr; gap:10px}
+  .stats .stat{padding:14px 18px; display:flex; align-items:center; justify-content:space-between; gap:14px; text-align:start}
+  .stats .stat b{font-size:23px}
+  .stats .stat span{margin-top:0; text-align:start}
+  .tgrid{grid-template-columns:1fr}
   body{font-size:16px; padding-bottom:76px}
   .wrap{padding:0 18px}
   .topbar .wrap{min-height:36px; font-size:12px; justify-content:center}
@@ -420,6 +438,10 @@ footer .btm{margin-top:52px; border-top:1px solid rgba(255,255,255,.1); padding:
 /* ---------- intro video ---------- */
 .video{background:#fff}
 .vwrap{max-width:960px; margin:0 auto}
+.vmore{display:flex; flex-direction:column; align-items:center; gap:11px; margin-top:20px}
+.vmore a{display:inline-flex; align-items:center; gap:8px; font-size:14.5px; font-weight:800; color:var(--navy); border-bottom:2px solid var(--gold); padding-bottom:3px}
+.vmore a svg{color:var(--gold)}
+.vmore a:hover{color:#0A1E3C}
 .vframe{position:relative; aspect-ratio:16/9; border-radius:22px; overflow:hidden; background:#0A1E3C; box-shadow:0 30px 70px rgba(10,30,60,.18)}
 .vframe iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
 .vframe.is-placeholder{background:linear-gradient(160deg,#FBF8EF,#F4EFE1); border:2px dashed #D9C48A; box-shadow:none}
@@ -436,7 +458,7 @@ footer .btm{margin-top:52px; border-top:1px solid rgba(255,255,255,.1); padding:
     <div class="tb-side">
       <a class="js-wa" href="#form"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2m0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.19-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24s8.24 3.7 8.24 8.24-3.7 8.24-8.24 8.24"/><path d="M16.56 14c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.12-.16.25-.64.81-.79.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.38-1.72-.15-.25-.02-.38.11-.5.11-.11.25-.29.37-.44.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.87.85-.87 2.07s.89 2.4 1.01 2.56c.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.68-1.18.21-.58.21-1.07.14-1.18-.06-.11-.22-.17-.47-.29"/></svg> واتساب</a>
       <span class="dot"></span>
-      <a class="tb-mail" href="mailto:connectcentre2012@gmail.com"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="M3 6.5l9 6 9-6"/></svg> <span>connectcentre2012@gmail.com</span></a>
+      <a class="tb-mail" href="mailto:info@connectmedical.academy"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="M3 6.5l9 6 9-6"/></svg> <span>info@connectmedical.academy</span></a>
     </div>
     <div class="tb-side tb-note">
       <span>كورس <span class="ltr">MRCP Part 1</span> — الدفعة الجديدة</span>
@@ -532,12 +554,12 @@ footer .btm{margin-top:52px; border-top:1px solid rgba(255,255,255,.1); padding:
   <div class="wrap">
     <div class="sec-head">
       <span class="eyebrow">الامتحان</span>
-      <h2>الزمالة البريطانية <span class="ltr">MRCP</span>: ثلاث مراحل.. ونحن معك في كل مرحلة</h2>
-      <p>تتكوّن الزمالة البريطانية (<span class="ltr">MRCP</span>) من ثلاث مراحل: الجزء الأول والجزء الثاني (تحريري)، ثم الجزء النهائي <span class="ltr">PACES</span> (إكلينيكي). ولكل مرحلة كورس متخصص في Connect Academy.</p>
+      <h2>الزمالة البريطانية <span class="ltr">MRCP</span>: أربعة مسارات.. ونحن معك في كل مرحلة</h2>
+      <p>الزمالة (<span class="ltr">MRCP</span>) ثلاث مراحل: الجزء الأول والجزء الثاني (تحريري)، ثم الجزء النهائي <span class="ltr">PACES</span> (إكلينيكي). ولكل مرحلة كورس متخصص، ومعها كورس مراجعة مستقل يمكن أخذه منفردًا. أربعة مسارات متاحة الآن في Connect Academy.</p>
     </div>
     <div class="tgrid">
       <article class="tcard current">
-        <span class="badge">المتاح الآن</span>
+        <span class="badge">المرحلة الأولى</span>
         <h3>الجزء الأول — <span class="ltr">Written</span></h3>
         <span class="en">MRCP PART 1 / MRCPI PART 1</span>
         <p>الكورس التأهيلي الكامل: شرح المنهج، مراجعة، وتدريب على الأسئلة والامتحانات التجريبية.</p>
@@ -547,23 +569,43 @@ footer .btm{margin-top:52px; border-top:1px solid rgba(255,255,255,.1); padding:
           <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg> أكثر من 10 امتحانات تجريبية</li>
         </ul>
         <div class="spacer"></div>
-        <a class="btn btn-gold" href="#form">اشترك الآن</a>
+        <a class="btn btn-gold" href="#form" data-course="الجزء الأول — MRCP Part 1">اشترك الآن</a>
       </article>
-      <article class="tcard muted">
-        <span class="badge">سجّل اهتمامك</span>
+      <article class="tcard">
+        <span class="badge">المرحلة الثانية</span>
         <h3>الجزء الثاني — <span class="ltr">Written</span></h3>
         <span class="en">MRCP PART 2</span>
-        <p>كورس متخصص للجزء الثاني. سجّل اهتمامك الآن وسنتواصل معك فور فتح التسجيل.</p>
+        <p>كورس متخصص للجزء الثاني: شرح المنهج والتدريب على نمط الأسئلة التحريرية.</p>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg> شرح المنهج كاملًا</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg> تدريب على نمط الأسئلة التحريرية</li>
+        </ul>
         <div class="spacer"></div>
-        <a class="js-wa btn btn-line" href="#form" data-intent="mrcp-part-2">سجّل اهتمامك</a>
+        <a class="btn btn-line" href="#form" data-course="الجزء الثاني — MRCP Part 2">اشترك الآن</a>
       </article>
-      <article class="tcard muted">
-        <span class="badge">سجّل اهتمامك</span>
+      <article class="tcard">
+        <span class="badge">المرحلة النهائية</span>
         <h3>الجزء النهائي <span class="ltr">PACES</span></h3>
         <span class="en">MRCP PACES</span>
-        <p>تدريب عملي على مهارات الاتصال والفحص الإكلينيكي. سجّل اهتمامك ونتواصل معك عند الفتح.</p>
+        <p>تدريب عملي على مهارات الاتصال والفحص الإكلينيكي على يد محاضرين متخصصين.</p>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg> تدريب إكلينيكي</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg> مهارات الاتصال</li>
+        </ul>
         <div class="spacer"></div>
-        <a class="js-wa btn btn-line" href="#form" data-intent="mrcp-paces">سجّل اهتمامك</a>
+        <a class="btn btn-line" href="#form" data-course="الجزء النهائي — MRCP PACES">اشترك الآن</a>
+      </article>
+      <article class="tcard rev">
+        <span class="badge">يمكن أخذه منفردًا</span>
+        <h3>كورس المراجعة</h3>
+        <span class="en">MRCP REVISION</span>
+        <p>مراجعة مكثفة قبل الامتحان، مناسب لك لو خلّصت الشرح أو جاهز للامتحان قريبًا.</p>
+        <ul>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg> مراجعة مكثفة</li>
+          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg> مناسب قبل الامتحان مباشرة</li>
+        </ul>
+        <div class="spacer"></div>
+        <a class="btn btn-line" href="#form" data-course="كورس المراجعة — MRCP Revision">اشترك الآن</a>
       </article>
     </div>
     <div class="sec-cta"><a class="js-wa btn btn-wa" href="#form">استفسر عن المسار الكامل للزمالة</a></div>
@@ -627,7 +669,7 @@ footer .btm{margin-top:52px; border-top:1px solid rgba(255,255,255,.1); padding:
     <div class="sec-head">
       <span class="eyebrow">المحاضرة التعريفية</span>
       <h2>شاهد المحاضرة التعريفية قبل أن تقرر</h2>
-      <p>محاضرة من داخل الكورس، تشاهدها هنا مباشرة لتتعرف على أسلوب الشرح ومستوى المحتوى.</p>
+      <p>محاضرة <span class="ltr">Endocrine Review</span> كاملة من داخل الكورس، تشاهدها هنا مباشرة لتتعرف على أسلوب الشرح ومستوى المحتوى.</p>
     </div>
     <div class="vwrap">
       <div class="vframe is-placeholder" id="introFrame">
@@ -636,6 +678,10 @@ footer .btm{margin-top:52px; border-top:1px solid rgba(255,255,255,.1); padding:
           <b>المحاضرة التعريفية</b>
           <span>يُضاف رابط الفيديو هنا ويُشغَّل داخل الصفحة نفسها.</span>
         </div>
+      </div>
+      <div class="vmore">
+        <a href="https://www.youtube.com/watch?v=FCvUGSGRgSM" target="_blank" rel="noopener">أو جرّب محاضرة Cardiology <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a>
+        <a href="https://www.youtube.com/watch?v=ercqTGoG9aI" target="_blank" rel="noopener">اعرف نظام الامتحان في 6 دقايق <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a>
       </div>
     </div>
   </div>
@@ -667,11 +713,13 @@ footer .btm{margin-top:52px; border-top:1px solid rgba(255,255,255,.1); padding:
         <div class="who"><span class="av">A</span><span><b>Areeg Osama Al Shaarawy</b><span>طبيبة — تقييم على صفحة كونكت</span></span></div>
       </article>
     </div>
-    <div class="stats three">
-      <div class="stat"><b>2011</b><span>سنة التأسيس</span></div>
-      <div class="stat"><b>+3,500</b><span>طبيب تدرّب مع كونكت منذ 2011</span></div>
+    <div class="stats">
+      <div class="stat rate"><b>+95%</b><span>نسبة نجاح طلاب Connect Academy في امتحانات الزمالة</span></div>
       <div class="stat"><b>518</b><span>طالبًا مسجلًا في كورس MRCP 1</span></div>
+      <div class="stat"><b>+3,500</b><span>طبيب تدرّب مع كونكت منذ 2011</span></div>
+      <div class="stat"><b>2011</b><span>سنة التأسيس</span></div>
     </div>
+    <div class="stat-note">الأرقام كما تعلنها Connect Academy.</div>
     <div class="instructor">
       <span class="ph">SN</span>
       <span><b>د. شريف نجم</b><span>محاضر كورسات <span class="ltr">MRCP Part 1 &amp; Part 2</span></span></span>
@@ -685,14 +733,30 @@ footer .btm{margin-top:52px; border-top:1px solid rgba(255,255,255,.1); padding:
   <div class="inner">
     <div class="glow"></div>
     <span class="eyebrow">عرض خاص لفترة محدودة</span>
-    <h2>كورس شرح <span class="plus">+</span> كورس مراجعة <span class="plus">+</span> أكثر من 10 امتحانات تجريبية مجانًا</h2>
-    <div class="pills">
-      <span class="pill"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6L9 17l-5-5"/></svg> كورس الشرح الكامل</span>
-      <span class="pill"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6L9 17l-5-5"/></svg> كورس المراجعة</span>
-      <span class="pill"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6L9 17l-5-5"/></svg> أكثر من 10 امتحانات تجريبية</span>
-      <span class="pill"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M20 6L9 17l-5-5"/></svg> بنك أسئلة يضم أكثر من 3,000 سؤال</span>
+    <h2>احجز الآن واحصل على الباقة الكاملة</h2>
+    <p class="osub">كورس الشرح + كورس المراجعة + أكثر من 10 امتحانات تجريبية مجانًا.. كل ده في عرض واحد لفترة محدودة.</p>
+    <div class="pkg">
+      <div class="pk">
+        <span class="pkn">01</span>
+        <span class="pki"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5V5.5"/><path d="M19 18v3H6.5"/></svg></span>
+        <b>كورس الشرح</b>
+        <span class="pd">25 محاضرة لايف ومسجلة تغطي المنهج كاملًا، مع كتاب CONNECT الحصري.</span>
+      </div>
+      <div class="pk">
+        <span class="pkn">02</span>
+        <span class="pki"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M20.5 12a8.5 8.5 0 1 1-2.6-6.1"/><path d="M20.5 4.5V10H15"/></svg></span>
+        <b>كورس المراجعة</b>
+        <span class="pd">مراجعة مكثفة قبل الامتحان.. ويمكن أخذه منفردًا لو خلّصت الشرح.</span>
+      </div>
+      <div class="pk">
+        <span class="pkn">03</span>
+        <span class="pki"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M9 8h6M9 12h6M9 16h3"/></svg></span>
+        <b>10 امتحانات تجريبية</b>
+        <span class="pd">محاكاة كاملة لطريقة الامتحان وتوزيع الوقت.. تتدرب قبل اليوم الكبير.</span>
+      </div>
     </div>
-    <a class="js-wa btn btn-gold" href="#form">اشترك الآن واحصل على العرض</a>
+    <div class="pkgbonus">مع بنك أسئلة يضم أكثر من 3,000 سؤال <span class="dot">·</span> تطبيق Connect Smart <span class="dot">·</span> جروب واتساب مع المحاضر</div>
+    <a class="js-wa btn btn-gold" href="#form">اشترك الآن واحصل على الباقة</a>
     <div class="alt">أو <a href="#form">سجّل بياناتك</a> وسيتواصل معك مستشارنا الأكاديمي.</div>
   </div>
 </section>
@@ -727,6 +791,15 @@ footer .btm{margin-top:52px; border-top:1px solid rgba(255,255,255,.1); padding:
               <option>لبنان</option><option>العراق</option><option>سوريا</option><option>فلسطين</option>
               <option>السودان</option><option>ليبيا</option><option>تونس</option><option>الجزائر</option>
               <option>المغرب</option><option>اليمن</option><option>بلد آخر</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="cs">المسار المطلوب</label>
+            <select id="cs" name="course">
+              <option value="الجزء الأول — MRCP Part 1" selected>الجزء الأول — MRCP Part 1</option>
+              <option value="الجزء الثاني — MRCP Part 2">الجزء الثاني — MRCP Part 2</option>
+              <option value="الجزء النهائي — MRCP PACES">الجزء النهائي — MRCP PACES</option>
+              <option value="كورس المراجعة — MRCP Revision">كورس المراجعة — MRCP Revision</option>
             </select>
           </div>
           <button type="submit" class="btn btn-gold">أرسل التفاصيل الآن</button>
@@ -822,7 +895,7 @@ footer .btm{margin-top:52px; border-top:1px solid rgba(255,255,255,.1); padding:
         <div class="soc">
           <a href="https://www.facebook.com/Connectacademy1" target="_blank" rel="noopener" aria-label="Facebook"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7h2.6l.4-3h-3V9.2c0-.9.3-1.5 1.6-1.5H17V5.1C16.6 5 15.7 5 14.7 5c-2.1 0-3.5 1.2-3.5 3.7V11H8.6v3h2.6v7z"/></svg></a>
           <a class="js-wa" href="#form" aria-label="WhatsApp"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38c1.45.79 3.08 1.21 4.79 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2m0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.19-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24s8.24 3.7 8.24 8.24-3.7 8.24-8.24 8.24"/></svg></a>
-          <a href="mailto:connectcentre2012@gmail.com" aria-label="Email"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="M3 6.5l9 6 9-6"/></svg></a>
+          <a href="mailto:info@connectmedical.academy" aria-label="Email"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="2.5" y="4.5" width="19" height="15" rx="2.5"/><path d="M3 6.5l9 6 9-6"/></svg></a>
         </div>
       </div>
       <div>
@@ -846,7 +919,7 @@ footer .btm{margin-top:52px; border-top:1px solid rgba(255,255,255,.1); padding:
         <h4>تواصل معنا</h4>
         <ul>
           <li><a class="js-wa" href="#form">واتساب</a></li>
-          <li><a href="mailto:connectcentre2012@gmail.com"><span class="ltr">connectcentre2012@gmail.com</span></a></li>
+          <li><a href="mailto:info@connectmedical.academy"><span class="ltr">info@connectmedical.academy</span></a></li>
           <li><a href="https://www.facebook.com/Connectacademy1" target="_blank" rel="noopener">صفحة كونكت على فيسبوك</a></li>
           <li><a href="#form">سجّل بياناتك</a></li>
         </ul>
@@ -876,7 +949,7 @@ const WA_NUMBER = "201002551052";        /* مؤقت: رقم محمد — الر
 const CAMPAIGN  = "mrcp-part1-landing";  /* اسم الحملة داخل الرسالة الجاهزة */
 
 /* ====== المحاضرة التعريفية: ضع رقم فيديو يوتيوب هنا (مثال: dQw4w9WgXcQ) ====== */
-const INTRO_VIDEO_ID = "";
+const INTRO_VIDEO_ID = "J-mOTSlHOSk";
 (function () {
   const f = document.getElementById("introFrame");
   if (INTRO_VIDEO_ID && f) {
@@ -889,8 +962,10 @@ const INTRO_VIDEO_ID = "";
 const MESSAGES = {
   main:            "السلام عليكم، أرغب في الاستفسار عن كورس MRCP Part 1 مع Connect Academy.",
   offer:           "السلام عليكم، أرغب في الاستفسار عن العرض الخاص لكورس MRCP Part 1 (كورس شرح + كورس مراجعة + الامتحانات التجريبية).",
-  "mrcp-part-2":   "السلام عليكم، أرغب في تسجيل اهتمامي بكورس MRCP Part 2 مع Connect Academy.",
-  "mrcp-paces":    "السلام عليكم، أرغب في تسجيل اهتمامي بكورس MRCP PACES مع Connect Academy."
+  "mrcp-part-1":   "السلام عليكم، أرغب في الاشتراك في كورس MRCP Part 1 مع Connect Academy.",
+  "mrcp-part-2":   "السلام عليكم، أرغب في الاشتراك في كورس MRCP Part 2 مع Connect Academy.",
+  "mrcp-paces":    "السلام عليكم، أرغب في الاشتراك في كورس MRCP PACES مع Connect Academy.",
+  "mrcp-revision": "السلام عليكم، أرغب في الاشتراك في كورس المراجعة MRCP Revision مع Connect Academy."
 };
 
 function waLink(intent, extra) {
@@ -899,6 +974,13 @@ function waLink(intent, extra) {
   const body = (extra ? extra + "\n\n" : "") + base + "\n\n" + ref;
   return "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(body);
 }
+
+document.querySelectorAll("[data-course]").forEach(function (a) {
+  a.addEventListener("click", function () {
+    const cs = document.getElementById("cs");
+    if (cs) cs.value = a.dataset.course;
+  });
+});
 
 document.querySelectorAll(".js-wa").forEach(function (a) {
   const intent = a.dataset.intent || (a.closest("#offer") ? "offer" : "main");
@@ -914,13 +996,14 @@ form.addEventListener("submit", function (e) {
   const nm = form.name.value.trim();
   const ph = form.phone.value.trim();
   const ct = form.country.value;
+  const co = form.course ? form.course.value : "";
   if (!nm || !ph || !ct) {
     [form.name, form.phone, form.country].forEach(function (f) {
       if (!f.value) f.style.borderColor = "#D14343";
     });
     return;
   }
-  const details = "السلام عليكم، أرغب في التسجيل في كورس MRCP Part 1.\n"
+  const details = "السلام عليكم، أرغب في الاشتراك في " + co + ".\n"
                 + "الاسم: " + nm + "\n"
                 + "الموبايل (واتساب): " + ph + "\n"
                 + "البلد: " + ct;
