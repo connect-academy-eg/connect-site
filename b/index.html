@@ -143,6 +143,24 @@ ul{padding:0;list-style:none}
 .ocard .btn{position:relative;z-index:1;margin-top:18px;width:100%}
 .ocard .alt2{font-size:12.5px;color:#9FB3CC;margin-top:12px;position:relative;z-index:1}
 .ocard .alt2 a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+
+/* bonus band */
+.bonusb{background:#fff; padding:64px 0}
+.bonusb .bhead{display:flex; align-items:center; gap:16px; flex-wrap:wrap; margin-bottom:6px}
+.bonusb .ribbon2{display:inline-flex; align-items:center; gap:9px; background:linear-gradient(180deg,#CB2430,#96121B); color:#fff; padding:9px 18px; border-radius:8px; font-weight:900; font-size:13px; letter-spacing:.6px; box-shadow:0 10px 22px rgba(150,18,27,.24)}
+.bonusb .ribbon2 b{letter-spacing:1.4px}
+.bonusb h2{font-size:clamp(21px,2.6vw,30px); color:var(--navy); letter-spacing:-.4px; margin-top:14px}
+.bonusb .lead2{font-size:15px; color:var(--muted); margin-top:8px; max-width:620px; line-height:1.85}
+.bonusb .bg2{display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:26px}
+.bonusb .bcard2{background:#FCFBF7; border:1px solid var(--line); border-radius:14px; padding:24px 22px; position:relative; overflow:hidden}
+.bonusb .bcard2::after{content:""; position:absolute; inset-inline-start:0; top:0; bottom:0; width:3px; background:linear-gradient(180deg,#CB2430,#96121B)}
+.bonusb .bi2{width:46px; height:46px; border-radius:12px; background:var(--navy); color:var(--gold2); display:grid; place-items:center; margin-bottom:14px}
+.bonusb .bcard2 h3{font-size:17.5px; color:var(--navy)}
+.bonusb .bcard2 .en2{display:block; font-size:11px; font-weight:900; letter-spacing:.9px; color:#96121B; margin-top:3px; direction:ltr; unicode-bidi:isolate}
+.bonusb .bcard2 p{font-size:14px; color:var(--muted); margin-top:9px; line-height:1.85}
+.bonusb .bcard2 .chips{margin-top:13px; display:flex; gap:8px; flex-wrap:wrap}
+.bonusb .bcard2 .chips span{font-size:12px; font-weight:900; color:var(--navy); background:#fff; border:1px solid #E4E7EC; border-radius:6px; padding:4px 10px}
+.bonusb .note2{font-size:12.5px; color:var(--muted2); font-weight:700; margin-top:18px}
 /* proof */
 .pquote{display:grid;grid-template-columns:1.15fr .85fr;gap:20px;align-items:stretch}
 .qv{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
@@ -232,6 +250,7 @@ html.shot *{animation:none!important;transition:none!important}
   .flist{grid-template-columns:1fr;gap:0}
   .osplit{grid-template-columns:1fr}
   .pquote{grid-template-columns:1fr}
+  .bonusb .bg2{grid-template-columns:1fr}
   .fgrid2{grid-template-columns:1fr}
   .faqwrap{grid-template-columns:1fr}
   footer .cols{grid-template-columns:1fr 1fr}
@@ -469,6 +488,7 @@ html.shot *{animation:none!important;transition:none!important}
           <div class="oitem"><span class="on">01</span><div><b>كورس الشرح</b><span>25 محاضرة لايف ومسجلة تغطي المنهج كاملًا، مع كتاب CONNECT الحصري.</span></div></div>
           <div class="oitem"><span class="on">02</span><div><b>كورس المراجعة</b><span>مراجعة مكثفة قبل الامتحان.. ويمكن أخذه منفردًا لو خلّصت الشرح.</span></div></div>
           <div class="oitem"><span class="on">03</span><div><b>10 امتحانات تجريبية</b><span>محاكاة كاملة لطريقة الامتحان وتوزيع الوقت.. تتدرب قبل اليوم الكبير.</span></div></div>
+          <div class="oitem"><span class="on">04</span><div><b>خطة مذاكرة مخصصة</b><span>مع Account Manager يضع الخطة ويتابع التزامك خطوة بخطوة.</span></div></div>
         </div>
         <div class="obonus">مع بنك أسئلة يضم أكثر من 3,000 سؤال · تطبيق Connect Smart · جروب واتساب مع المحاضر</div>
       </div>
@@ -480,6 +500,33 @@ html.shot *{animation:none!important;transition:none!important}
         <div class="alt2">أو <a href="#form">سجّل بياناتك</a> وسنتواصل معك</div>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="bonusb" id="bonus">
+  <div class="wrap">
+    <div class="bhead">
+      <span class="ribbon2"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M20 12v8.5a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 20.5V12"/><rect x="2.5" y="7.5" width="19" height="4.5" rx="1"/><path d="M12 7.5V22"/><path d="M12 7.5S10.5 3 8 3a2.5 2.5 0 0 0 0 5z"/><path d="M12 7.5S13.5 3 16 3a2.5 2.5 0 0 1 0 5z"/></svg> هديتين مجانًا <b>BONUS</b></span>
+    </div>
+    <h2>الهديتان داخل الباقة</h2>
+    <p class="lead2">حاجتان زيادة بتحصل عليهما مع الاشتراك، منفصلتان عن محتوى الكورس الأساسي.</p>
+    <div class="bg2">
+      <article class="bcard2">
+        <span class="bi2"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="2.5" y="4" width="19" height="13" rx="2.5"/><path d="M6 21h12"/><path d="M12 17v4"/><path d="M9.6 8.6a1.6 1.6 0 1 1 2.3 1.5c-.4.2-.6.6-.6 1v.4"/><path d="M11.4 13.4h.01"/></svg></span>
+        <h3>بنك أسئلة تفاعلي</h3>
+        <span class="en2">INTERACTIVE QUESTION BANK</span>
+        <p>أكثر من 3,000 سؤال تفاعلي، مع الإجابات والـExplanations، وأسئلة لكل Chapter وQuiz بعد كل محاضرة.</p>
+        <div class="chips"><span>+3,000 سؤال</span><span>Explanations</span><span>Quiz لكل Chapter</span></div>
+      </article>
+      <article class="bcard2">
+        <span class="bi2"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M10 9l5 3-5 3z" fill="currentColor" stroke="none"/><path d="M7 20v2"/><path d="M17 20v2"/></svg></span>
+        <h3>Crash Course</h3>
+        <span class="en2">RECALLS &amp; PAST QUESTIONS</span>
+        <p>كورس مسجّل لحل الـRecalls وأسئلة السنوات السابقة، مع تكتيكات التعامل مع الأسئلة وإدارة الوقت.</p>
+        <div class="chips"><span>Recalls</span><span>أسئلة السنوات السابقة</span><span>تكتيكات الأسئلة</span></div>
+      </article>
+    </div>
+    <div class="note2">الهديتان جزء من الباقة الكاملة ولا تحتاج أي رسوم إضافية.</div>
   </div>
 </section>
 
