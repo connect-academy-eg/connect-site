@@ -224,7 +224,7 @@ footer .logo img{height:44px}
 .offer .alt{margin-top:18px; font-size:14px; color:#A9BBD4}
 .offer .alt a{color:#fff; text-decoration:underline; text-underline-offset:4px; font-weight:700}
 .offer .osub{max-width:760px; margin:16px auto 0; color:#C4D2E6; font-size:16px; line-height:1.9}
-.offer .pkg{display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin:34px auto 0; max-width:1010px; text-align:start}
+.offer .pkg{display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin:34px auto 0; max-width:1010px; text-align:start}
 .offer .pk{position:relative; background:rgba(255,255,255,.06); border:1px solid rgba(231,199,102,.32); border-radius:16px; padding:24px 22px 22px}
 .offer .pkn{position:absolute; inset-block-start:14px; inset-inline-end:18px; font-size:12px; font-weight:900; letter-spacing:1.5px; color:rgba(231,199,102,.5)}
 .offer .pki{width:44px; height:44px; border-radius:12px; background:rgba(231,199,102,.15); color:var(--gold-2); display:grid; place-items:center; margin-bottom:14px}
@@ -234,6 +234,22 @@ footer .logo img{height:44px}
 .offer .pkgbonus .dot{opacity:.5; margin:0 8px}
 .offer .pkg + .btn{margin-top:32px}
 
+
+/* ---------- bonus band ---------- */
+.bonus{background:var(--cream); padding:80px 0 64px}
+.bonus .shell{position:relative; background:#fff; border:1px solid #EADFC0; border-radius:20px; padding:56px 34px 34px; box-shadow:0 20px 50px rgba(10,30,60,.06)}
+.bonus .ribbon{position:absolute; top:-24px; left:0; right:0; margin:0 auto; width:max-content; max-width:calc(100% - 28px); display:inline-flex; align-items:center; gap:11px; background:linear-gradient(180deg,#CB2430,#96121B); color:#fff; padding:11px 24px; border-radius:12px; font-weight:900; font-size:15.5px; box-shadow:0 14px 28px rgba(150,18,27,.3); white-space:nowrap; overflow:hidden}
+.bonus .ribbon b{letter-spacing:1.2px}
+.bonus .bgrid{display:grid; grid-template-columns:1fr 1fr; gap:0}
+.bonus .bcard{padding:6px 26px}
+.bonus .bcard + .bcard{border-inline-start:1px solid var(--line2)}
+.bonus .bi{width:54px; height:54px; border-radius:15px; background:linear-gradient(160deg,#12325C,#0A1E3C); color:var(--gold-2); display:grid; place-items:center; margin-bottom:15px}
+.bonus .bcard h3{font-size:19px; color:var(--navy)}
+.bonus .bcard .en{display:block; text-align:start; direction:ltr; unicode-bidi:isolate; font-size:11.5px; font-weight:900; letter-spacing:.9px; color:var(--gold); margin-top:3px}
+.bonus .bcard p{font-size:14.5px; color:var(--muted); margin-top:11px; line-height:1.85}
+.bonus .chip{display:inline-flex; align-items:center; gap:7px; margin-top:14px; background:#FBF4DF; border:1px solid var(--gold-soft); color:#6B5A22; font-size:13px; font-weight:900; padding:6px 14px; border-radius:20px}
+.bonus .chip svg{color:var(--gold)}
+.bonus .note{text-align:center; font-size:12.5px; color:var(--muted2); font-weight:700; margin-top:22px}
 /* ---------- proof ---------- */
 .proof{background:var(--cream)}
 .quotes{display:grid; grid-template-columns:1.32fr 1fr; gap:24px; align-items:stretch}
@@ -369,6 +385,7 @@ footer .btm{margin-top:52px; border-top:1px solid rgba(255,255,255,.1); padding:
   .stats{grid-template-columns:repeat(2,1fr)}
   footer .cols{grid-template-columns:1fr 1fr}
 }
+@media (max-width:1080px){.offer .pkg{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:900px){
   .sec{padding:68px 0}
   .hero{padding:56px 0 64px}
@@ -390,6 +407,10 @@ footer .btm{margin-top:52px; border-top:1px solid rgba(255,255,255,.1); padding:
   .stats .stat b{font-size:23px}
   .stats .stat span{margin-top:0; text-align:start}
   .tgrid{grid-template-columns:1fr}
+  .bonus .bgrid{grid-template-columns:1fr}
+  .bonus .bcard + .bcard{border-inline-start:0; border-top:1px solid var(--line2); margin-top:18px; padding-top:18px}
+  .bonus .shell{padding:46px 20px 26px}
+  .bonus .ribbon{font-size:13px; padding:9px 14px; gap:8px}
   body{font-size:16px; padding-bottom:76px}
   .wrap{padding:0 18px}
   .topbar .wrap{min-height:36px; font-size:12px; justify-content:center}
@@ -840,10 +861,41 @@ footer .btm{margin-top:52px; border-top:1px solid rgba(255,255,255,.1); padding:
         <b>10 امتحانات تجريبية</b>
         <span class="pd">محاكاة كاملة لطريقة الامتحان وتوزيع الوقت.. تتدرب قبل اليوم الكبير.</span>
       </div>
+      <div class="pk">
+        <span class="pkn">04</span>
+        <span class="pki"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3.5" y="4.5" width="17" height="16" rx="2.5"/><path d="M3.5 9.5h17"/><path d="M8 3v3M16 3v3"/><path d="M8.5 14h3"/></svg></span>
+        <b>خطة مذاكرة مخصصة</b>
+        <span class="pd">مع Account Manager يضع الخطة ويتابع التزامك خطوة بخطوة.</span>
+      </div>
     </div>
     <div class="pkgbonus">مع بنك أسئلة يضم أكثر من 3,000 سؤال <span class="dot">·</span> تطبيق Connect Smart <span class="dot">·</span> جروب واتساب مع المحاضر</div>
     <a class="js-wa btn btn-gold" href="#form">اشترك الآن واحصل على الباقة</a>
     <div class="alt">أو <a href="#form">سجّل بياناتك</a> وسيتواصل معك مستشارنا الأكاديمي.</div>
+  </div>
+</section>
+
+<section class="bonus" id="bonus">
+  <div class="wrap">
+    <div class="shell">
+      <span class="ribbon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M20 12v8.5a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 20.5V12"/><rect x="2.5" y="7.5" width="19" height="4.5" rx="1"/><path d="M12 7.5V22"/><path d="M12 7.5S10.5 3 8 3a2.5 2.5 0 0 0 0 5z"/><path d="M12 7.5S13.5 3 16 3a2.5 2.5 0 0 1 0 5z"/></svg> هديتين مجانًا عند الاشتراك <b>| BONUS</b></span>
+      <div class="bgrid">
+        <article class="bcard">
+          <span class="bi"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="2.5" y="4" width="19" height="13" rx="2.5"/><path d="M6 21h12"/><path d="M12 17v4"/><path d="M9.6 8.6a1.6 1.6 0 1 1 2.3 1.5c-.4.2-.6.6-.6 1v.4"/><path d="M11.4 13.4h.01"/></svg></span>
+          <h3>بنك أسئلة تفاعلي</h3>
+          <span class="en">INTERACTIVE QUESTION BANK</span>
+          <p>بنك أسئلة يضم أكثر من 3,000 سؤال، مع الإجابات والـExplanations لكل سؤال، وأسئلة مخصصة لكل Chapter وQuiz بعد كل محاضرة.</p>
+          <span class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg> أكثر من 3,000 سؤال + Explanations</span>
+        </article>
+        <article class="bcard">
+          <span class="bi"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M10 9l5 3-5 3z" fill="currentColor" stroke="none"/><path d="M7 20v2"/><path d="M17 20v2"/></svg></span>
+          <h3>Crash Course</h3>
+          <span class="en">RECALLS &amp; PAST QUESTIONS</span>
+          <p>كورس مسجّل لحل الـRecalls وأسئلة السنوات السابقة، مع تكتيكات التعامل مع الأسئلة وإدارة الوقت داخل الامتحان.</p>
+          <span class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg> Recalls + أسئلة السنوات السابقة</span>
+        </article>
+      </div>
+      <div class="note">الهديتان جزء من الباقة الكاملة ولا تحتاج أي رسوم إضافية.</div>
+    </div>
   </div>
 </section>
 
