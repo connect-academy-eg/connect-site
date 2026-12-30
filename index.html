@@ -81,6 +81,8 @@ ul{margin:0; padding:0; list-style:none}
 .hdr{position:sticky; top:0; z-index:60; background:rgba(255,255,255,.94); backdrop-filter:blur(12px); border-bottom:1px solid var(--line-2)}
 .hdr .wrap{display:flex; align-items:center; gap:26px; min-height:78px}
 .logo{display:flex; align-items:center; gap:12px; flex:0 0 auto}
+.logo img{height:46px; width:auto; display:block}
+footer .logo img{height:44px}
 .logo .mk{
   width:46px; height:46px; border-radius:13px; display:grid; place-items:center;
   background:linear-gradient(160deg,var(--navy-3),var(--navy)); color:var(--gold-2);
@@ -395,7 +397,7 @@ footer .btm{margin-top:52px; border-top:1px solid rgba(255,255,255,.1); padding:
   .topbar .tb-side{gap:14px}
   .topbar .dot{display:none}
   .hdr .wrap{min-height:66px; gap:10px}
-  .logo .mk{width:40px; height:40px; border-radius:11px; font-size:18px}
+  .logo img{height:36px}
   .logo .nm{font-size:14px; letter-spacing:0}
   .logo .tg{font-size:8px; letter-spacing:1.1px}
   .hdr .btn-gold{display:none}
@@ -442,6 +444,26 @@ footer .btm{margin-top:52px; border-top:1px solid rgba(255,255,255,.1); padding:
 .vmore a{display:inline-flex; align-items:center; gap:8px; font-size:14.5px; font-weight:800; color:var(--navy); border-bottom:2px solid var(--gold); padding-bottom:3px}
 .vmore a svg{color:var(--gold)}
 .vmore a:hover{color:#0A1E3C}
+.slider-wrap{margin-top:34px}
+.slider-head{display:flex; align-items:baseline; gap:14px; flex-wrap:wrap; margin-bottom:16px}
+.slider-head b{font-size:17px; color:var(--navy); font-weight:900}
+.slider-head span{font-size:13.5px; color:var(--muted); font-weight:600}
+.slider{display:flex; gap:14px; overflow-x:auto; scroll-snap-type:x mandatory; padding:4px 2px 14px; scrollbar-width:thin; -webkit-overflow-scrolling:touch}
+.slider::-webkit-scrollbar{height:6px}
+.slider::-webkit-scrollbar-thumb{background:#D7DEE8; border-radius:6px}
+.vcard{flex:0 0 268px; scroll-snap-align:start; background:#fff; border:1px solid var(--line); border-radius:16px; padding:0 0 14px; text-align:start; cursor:pointer; font-family:inherit; overflow:hidden; transition:border-color .16s, box-shadow .16s, transform .16s; display:flex; flex-direction:column; gap:0}
+.vcard:hover{border-color:var(--gold-soft); box-shadow:0 14px 34px rgba(10,30,60,.1); transform:translateY(-2px)}
+.vcard.is-active{border-color:var(--gold); box-shadow:0 14px 34px rgba(201,162,39,.2)}
+.vthumb{position:relative; display:block; aspect-ratio:16/9; background:#0A1E3C; overflow:hidden}
+.vthumb img{width:100%; height:100%; object-fit:cover; display:block}
+.vplay2{position:absolute; inset:0; margin:auto; width:42px; height:42px; border-radius:50%; background:rgba(255,255,255,.94); color:var(--navy); display:grid; place-items:center; box-shadow:0 8px 22px rgba(0,0,0,.3)}
+.vcard:hover .vplay2{background:var(--gold-2)}
+.vdur{position:absolute; inset-block-end:8px; inset-inline-start:8px; background:rgba(10,30,60,.86); color:#fff; font-size:11px; font-weight:800; padding:2px 7px; border-radius:5px; letter-spacing:.3px}
+.vt{display:block; font-size:14px; font-weight:800; color:var(--navy); line-height:1.5; padding:12px 14px 0}
+.vk{display:block; font-size:11.5px; font-weight:800; color:var(--gold); padding:6px 14px 0}
+.snav{display:flex; gap:8px; justify-content:flex-start; margin-top:2px}
+.sbtn{width:38px; height:38px; border-radius:50%; border:1px solid var(--line); background:#fff; color:var(--navy); display:grid; place-items:center; cursor:pointer; transition:background .15s, border-color .15s}
+.sbtn:hover{background:var(--cream); border-color:var(--gold-soft)}
 .vframe{position:relative; aspect-ratio:16/9; border-radius:22px; overflow:hidden; background:#0A1E3C; box-shadow:0 30px 70px rgba(10,30,60,.18)}
 .vframe iframe{position:absolute; inset:0; width:100%; height:100%; border:0}
 .vframe.is-placeholder{background:linear-gradient(160deg,#FBF8EF,#F4EFE1); border:2px dashed #D9C48A; box-shadow:none}
@@ -469,8 +491,7 @@ footer .btm{margin-top:52px; border-top:1px solid rgba(255,255,255,.1); padding:
 <header class="hdr">
   <div class="wrap">
     <a href="#" class="logo" aria-label="Connect Academy">
-      <span class="mk">C</span>
-      <span class="txt"><span class="nm">Connect Academy</span><span class="tg">WHERE GREAT SPECIALISTS ARE BUILT</span></span>
+      <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPoAAABBCAMAAADPP0m5AAAAclBMVEU4YY+gGyZoRGOTJjYFbakLcKuxERYOdK+xERaxERYNdK+xERZLntAIcq2xERYAbqoAYJ6xERZtuuQxj8QBbqqxERYAa6cQebNYqNcAbKmxERYhhLyzEhhxveZKns8ykMUjhr0VfLULdbABbaoAYZ+xERakBUq/AAAAIHRSTlMAAQ0MGRseLjFBQ1FbYWR7h4mRlpy6vMbh4ufo9f/+/njYILsAAAnKSURBVHja7ZqLWuKw1oa/BS2BYglIaA04IzRy/7f4J2ulpB3KwV+36H72O44PNK3j2y8nVgf/4y6UNpV991hbLYtsoNlyc2gd4b8Hpa0T3iMVCCcyzdYJo9BnRviVqKoJ9OVxYrT04m1j27zsJU+bX6k+MofmcGiYJF+hpbDsnRD3KkNi8YpfiKoPEfZv5TQiOoo3TEfeptxpu/2FqRe7w37vv/y3WhdK5aooje/gKrqY9+gdmrm1at0NnUI//sLUgzmzW2cAsQwRcg3xWr5HcaMowI1VdC8gjLf3q4/xQ1C7/f5t//b2FsQTRN3e7sV3BVFqRXSvTqHfrT7e/pC1YFR788ATBlHRvM7RI3PiPhKd1/vV58fjakx4PGsW//u3wDD2XTLP8A9G3BVLrI73qsu52xkejtqz+N8nDFNGc3Xe0rB6QRz6/eq0PQZWYzyYWsyfMcyIQz8cSpyhGo49tNDqeEt9ipYJmz8+eCXmLyMMoyX0GufkTdOqT15vqaetHi1Y/PHBr72554kwTAxd0YD6QdR59N5SXxzH1N6E44ntlPAoRvvroRfe3A2HDhXUXVCfHC+qp1V/2r7kHrLZPDr44vpIx1LUSwxQHrjHFxz6VXU+Y56WNs+UFq8xeDyG9V76O66vbKPBaw+HkLri0K+rT/ykviAwKxYG0aQNnggPoJahjku8v1/s76gPPNhH2HTVx3RhJV+1S5voAtQGv3lI8DsZ6hiGclZvNAbI9qxe0fTYVV/NB0JnwfT61PtT8Ph2ZD/zTBfUC1EvMcDTnjv8Epuu+nh7XrAgPiMeX/CZRBDmWwl+Pusyv85ikI+q71kdF2B11xQYoN7zNKc4dFEXsxmhj5yxBSO3ASfGq+MXgQ8xEvX1ZXWOXQ2Gvpf+vknqMpLPYt9IK6WlrZMQ0Wz7AHVJ/e22OuGMnQz1cnbsqvt3Z7HPj8IEiCfE7U0K/hHqh+B+eZoTdVfQWct6z/3dxg68FfU0qhPUhjol2eyf9wuafAX4GLsDf2QdYRj1zu6azrdCEnohkbZ7+DjuZ/0tbGROALbc37NBQOiSl0tTBcyylKp/dgV8FLNn9wtbeMpFvSb0UWLejvQVRXXOtJ/qmGVZmNqlbVJzvSvQdMqgOf6p+rv3RNX+NkLDf1Jx3BI+SHnwXd7Lq4u7Oc9Zjy94oDfO5nNWnkDGuoTfjz2N4xXFLrAdsXdLK//eCdy4SNIHla15E+iWzrk8+lGsuO8uuC9F3XYnutF6L+auaLdmor5lzX7s8W60K5p0kiKYxxLwPsizQYUW7XrE1GHYPIif37by4+pF+CWC/Fp1R5mpo2aM3ens1BN37S9bxv3JmGLqaZWaUi/0LatTXNpmWv7NFv5xaUbJKtaLtPJLwEbzA9+43m1zCh+FyPAPCuzqtdZ6bepd0zTVqT4V3V1tQmsd77UL5jF0YHxM2cocPpvJtkuOST+PS9uWar7Z9fqEWRtjFJjcNjHXWhc5CJkKDwUKYGmWxuPPrvdMvNSzxP+H6tC7jW0EqcsH0ghr5yVbtCN33FOfpi6ejskdIFnaVqMgfml+yWwjw6FWBDo9FFAgDyIlF89rfAoCTH/weFIH4tyZNLEyJmsn7wV11Tfcx/ts4kZmIr1kXkj1G4PULL7fPYHQhfq1pcAan6aomkRUwwlSlbizvVAVQAq9qz5t70jidRLXtNlEpoa1bCEJ55BpePjtcsIV5KN2gU9DVBjrRFuoSnTxza29/7JLBU8bOjyTFHC8Ja9bT1zUQHJr5gs+hYvAF8qBis3fbpirv8wIXwFRVpSl9pRlkeOc3DcvuTVDr9xCrXrarNKYOp9btuHdK9+DjdwrKYqpC+UP2WZc5YnNX/B1UPxGl9p6TbJQzXvqm7NiZCxMbVmdr5gUsTxCF3ZYvLm8Bq399X/+PuMzjBcfYIwe3Q8ikxR6j+nrcUvU5v8qV6xF/XLouxGu8/L3j+cJn4Cmxzs5r51OJPSoeL53F+bcLURdWKHmOer5qYtCQN0VOpSP3KuP8BnuVhcWNBw6poOhc+WR0tnMFBz6n0R6BKK9um+95fTEV7/g29RZtZ3A2uUKwvRC6OefXLdQXu7MXVKvOfQ14Sr0zBc/41NMVhv/p8eiy5yZBVbpEWEKHT31GS5B8/TxrRxI/UVsw8p2u7/j5Y8M9U9CJ/rvkYhv5q9xrKbQp4jMJPQ7utcMa1HvuUvQWSMr2w31XK7O8X1MY914ciovI6mz1UXo9ICGYun/uctaEswk9XuH+ncy2bSdXkKcUFK/HjqonSzap9pDfrls5XCDNaf+TPhGaNw+LIllqV7qM1xj29bnSp/r8KpO6j71Fx4vT/hmVr1PJSfm10NPC/s4lHIvlb/zhns86NZQD+45vpU02bWhJ/UZ4Qq0aTe6O1YfzCxzHPutDfybbOC/n+k2hZ7UOfTb3WVByrtdqn6PHLvre/4fyPcN9fPJbvXPfhVXIVGfkHxAqTGI5cLbLsMV0kfeBzDeSIUiQYtboaOtzhmuwawxiHbsvsYVMinxKDyGVei6PbHZLfVZLFpYHs4FYYiRFfe6L1bk1HnDhb0dHsWUQ09Mb18hu7+c1fbrf9BgqHx3Ub5UeYhYFbpumo46GS5grQmPgmSdx92MpaJTspk89ti/BbgQfzJZ9p4xyIMpZwmJmq8u6atE/vOX0Ssvh0ZS/fcRRDJZSvWzVyU1hBMjuVzhF7HluoaVHt178NQ3KfiUHt2IC758h8+Su9sdp7R0fszJDsTiX3R1eTv3OgbSU7MOjUWXsuoUvv1L2w71NCIqfBJi9cHfOJmo5SV17VxxtzptjhsQsmHOqsPamMpjjOYKcCJjRl+hXjrrai9RoXJOw1inrXWuzK0/VvJfKOubiA+TP8vmol4bZ/gG2MJ/cwUP5Ar8w0rrXG1dVYTDlSyIi7tnByKQgC/kXN0b6Npq7UzllLcprDPW5ia89ce9Zu1M7eQwtDGuZHXlSu2ycL0JIVkTXgbZyjjtX9eurlxuTeZ0+v/BPwVRz+AdQuie0tQEq0lb0sa6XFfkNZ1G5ko+7NXrqG74Am0zfjxTOaMtwVTaeUzpULjcf2mrXcYlqs2jzc/VIerGGWOUqeDVoa32SbfqtvbfSz5cOFPJRZn1cdta83gPeRvtysx69cqYsrRenbx65qwJzjRb/FD1MKY9RUfdo/k4hVnVZlHdyfhH6cow3yobznMem9vQxt91UOfgybgSgckUPwjKjFJLL6Byo1H4sKjUgC5QeE2jtfbH1ZLCAM8pHV6GY4UmIDe5MnKtlpea8nBAaeRL/zJDZfEjIZBUYdPb/iSLeIT6DfEIn5Eaeo0kjdZpPIr/A/xIC7FDoe9jAAAAAElFTkSuQmCC" alt="Connect Academy" width="250" height="65">
     </a>
     <nav class="nav">
       <a href="#exam">الامتحان</a>
@@ -683,6 +704,59 @@ footer .btm{margin-top:52px; border-top:1px solid rgba(255,255,255,.1); padding:
         <a href="https://www.youtube.com/watch?v=FCvUGSGRgSM" target="_blank" rel="noopener">أو جرّب محاضرة Cardiology <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a>
         <a href="https://www.youtube.com/watch?v=ercqTGoG9aI" target="_blank" rel="noopener">اعرف نظام الامتحان في 6 دقايق <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></a>
       </div>
+      <div class="slider-wrap">
+        <div class="slider-head">
+          <b>فيديوهات مختارة من داخل الكورس</b>
+          <span>محاضرات ونصائح وقصص نجاح.. اختار فيديو وهيتشغّل في المشغّل فوق.</span>
+        </div>
+        <div class="slider" id="vslider">
+        <button class="vcard" type="button" data-vid="J-mOTSlHOSk" data-title="محاضرة Endocrine Review كاملة">
+          <span class="vthumb"><img src="https://i.ytimg.com/vi/J-mOTSlHOSk/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt=""><span class="vplay2"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="vdur">2:35:52</span></span>
+          <b class="vt">محاضرة Endocrine Review كاملة</b><span class="vk">محاضرة</span>
+        </button>
+        <button class="vcard" type="button" data-vid="FCvUGSGRgSM" data-title="محاضرة Cardiology: ECG و Arrhythmias">
+          <span class="vthumb"><img src="https://i.ytimg.com/vi/FCvUGSGRgSM/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt=""><span class="vplay2"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="vdur">3:01:52</span></span>
+          <b class="vt">محاضرة Cardiology: ECG و Arrhythmias</b><span class="vk">محاضرة</span>
+        </button>
+        <button class="vcard" type="button" data-vid="lCgEBFtmtaE" data-title="شرح Respiratory Function Tests">
+          <span class="vthumb"><img src="https://i.ytimg.com/vi/lCgEBFtmtaE/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt=""><span class="vplay2"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="vdur">11:01</span></span>
+          <b class="vt">شرح Respiratory Function Tests</b><span class="vk">من المحاضرات</span>
+        </button>
+        <button class="vcard" type="button" data-vid="AunrnsK-wCg" data-title="أشهر أسئلة امتحان MRCP وشرحها">
+          <span class="vthumb"><img src="https://i.ytimg.com/vi/AunrnsK-wCg/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt=""><span class="vplay2"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="vdur">8:05</span></span>
+          <b class="vt">أشهر أسئلة امتحان MRCP وشرحها</b><span class="vk">أسئلة الامتحان</span>
+        </button>
+        <button class="vcard" type="button" data-vid="ercqTGoG9aI" data-title="الدليل الشامل لامتحان MRCP / MRCPI">
+          <span class="vthumb"><img src="https://i.ytimg.com/vi/ercqTGoG9aI/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt=""><span class="vplay2"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="vdur">6:35</span></span>
+          <b class="vt">الدليل الشامل لامتحان MRCP / MRCPI</b><span class="vk">عن الامتحان</span>
+        </button>
+        <button class="vcard" type="button" data-vid="KddkuBXdxGU" data-title="إيه أجزاء الزمالة البريطانية؟">
+          <span class="vthumb"><img src="https://i.ytimg.com/vi/KddkuBXdxGU/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt=""><span class="vplay2"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="vdur">1:38</span></span>
+          <b class="vt">إيه أجزاء الزمالة البريطانية؟</b><span class="vk">عن الامتحان</span>
+        </button>
+        <button class="vcard" type="button" data-vid="35CRQNIyrmE" data-title="إزاي أجهّز نفسي للامتحان؟">
+          <span class="vthumb"><img src="https://i.ytimg.com/vi/35CRQNIyrmE/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt=""><span class="vplay2"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="vdur">1:38</span></span>
+          <b class="vt">إزاي أجهّز نفسي للامتحان؟</b><span class="vk">نصائح</span>
+        </button>
+        <button class="vcard" type="button" data-vid="cVo8qVGz5oE" data-title="5 نصائح لو حجزت الامتحان وفاضل 3 شهور">
+          <span class="vthumb"><img src="https://i.ytimg.com/vi/cVo8qVGz5oE/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt=""><span class="vplay2"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="vdur">1:39</span></span>
+          <b class="vt">5 نصائح لو حجزت الامتحان وفاضل 3 شهور</b><span class="vk">نصائح</span>
+        </button>
+        <button class="vcard" type="button" data-vid="m10_8FP-aNI" data-title="ليه هتحتاج الزمالة البريطانية؟">
+          <span class="vthumb"><img src="https://i.ytimg.com/vi/m10_8FP-aNI/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt=""><span class="vplay2"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="vdur">1:17</span></span>
+          <b class="vt">ليه هتحتاج الزمالة البريطانية؟</b><span class="vk">عن الامتحان</span>
+        </button>
+        <button class="vcard" type="button" data-vid="VLFPicF8HsI" data-title="قصة نجاح د. تسنيم في MRCP">
+          <span class="vthumb"><img src="https://i.ytimg.com/vi/VLFPicF8HsI/mqdefault.jpg" width="320" height="180" loading="lazy" decoding="async" alt=""><span class="vplay2"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"/></svg></span><span class="vdur">13:39</span></span>
+          <b class="vt">قصة نجاح د. تسنيم في MRCP</b><span class="vk">قصة نجاح</span>
+        </button>
+        </div>
+        <div class="snav">
+          <button type="button" class="sbtn" data-dir="1" aria-label="السابق"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M9 5l7 7-7 7"/></svg></button>
+          <button type="button" class="sbtn" data-dir="-1" aria-label="التالي"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M15 5l-7 7 7 7"/></svg></button>
+        </div>
+      </div>
+
     </div>
   </div>
 </section>
@@ -888,8 +962,7 @@ footer .btm{margin-top:52px; border-top:1px solid rgba(255,255,255,.1); padding:
     <div class="cols">
       <div>
         <div class="logo">
-          <span class="mk">C</span>
-          <span class="txt"><span class="nm">Connect Academy</span><span class="tg">WHERE GREAT SPECIALISTS ARE BUILT</span></span>
+          <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPoAAABBCAYAAAD44bmLAAAAGXRFWHRTb2Z0d2FyZQBBZG9iZSBJbWFnZVJlYWR5ccllPAAAAyFpVFh0WE1MOmNvbS5hZG9iZS54bXAAAAAAADw/eHBhY2tldCBiZWdpbj0i77u/IiBpZD0iVzVNME1wQ2VoaUh6cmVTek5UY3prYzlkIj8+IDx4OnhtcG1ldGEgeG1sbnM6eD0iYWRvYmU6bnM6bWV0YS8iIHg6eG1wdGs9IkFkb2JlIFhNUCBDb3JlIDUuNi1jMTQyIDc5LjE2MDkyNCwgMjAxNy8wNy8xMy0wMTowNjozOSAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczp4bXBNTT0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wL21tLyIgeG1sbnM6c3RSZWY9Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9zVHlwZS9SZXNvdXJjZVJlZiMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIENDIChXaW5kb3dzKSIgeG1wTU06SW5zdGFuY2VJRD0ieG1wLmlpZDpBREQ0QjgwNkYyODMxMUVBQUQxQTlEQzJDNkQ3OUE0QiIgeG1wTU06RG9jdW1lbnRJRD0ieG1wLmRpZDpBREQ0QjgwN0YyODMxMUVBQUQxQTlEQzJDNkQ3OUE0QiI+IDx4bXBNTTpEZXJpdmVkRnJvbSBzdFJlZjppbnN0YW5jZUlEPSJ4bXAuaWlkOkFERDRCODA0RjI4MzExRUFBRDFBOURDMkM2RDc5QTRCIiBzdFJlZjpkb2N1bWVudElEPSJ4bXAuZGlkOkFERDRCODA1RjI4MzExRUFBRDFBOURDMkM2RDc5QTRCIi8+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+d8P1qgAAEvxJREFUeNrsXQt0FcUZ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" alt="Connect Academy" width="250" height="65">
         </div>
         <p class="about">أكثر من 14 سنة في تأهيل الأطباء للزمالات والامتحانات البريطانية: محاضرات، بنك أسئلة، متابعة، ودعم حتى إتمام التسجيل.</p>
         <div class="soc">
@@ -929,9 +1002,7 @@ footer .btm{margin-top:52px; border-top:1px solid rgba(255,255,255,.1); padding:
       <span>© 2026 Connect Academy. جميع الحقوق محفوظة.</span>
       <span>هذه الصفحة تعريفية للكورس ولا تعرض أسعارًا.</span>
     </div>
-    <div class="draft">
-      <b>ملاحظة نسخة التصميم:</b> العناصر التالية مؤقتة وتُستبدل قبل النشر — اسم الأكاديمية النهائي، رقم واتساب كونكت الرسمي، اختيار الشهادات، ونصوص الأسئلة الشائعة الرسمية من ملف كونكت.
-    </div>
+    
   </div>
 </footer>
 
@@ -974,6 +1045,30 @@ function waLink(intent, extra) {
   const body = (extra ? extra + "\n\n" : "") + base + "\n\n" + ref;
   return "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(body);
 }
+
+/* ====== مشغّل الفيديوهات: يعمل فقط عند الضغط ====== */
+function playVideo(id, title) {
+  const f = document.getElementById("introFrame");
+  if (!f || !id) return;
+  f.classList.remove("is-placeholder");
+  f.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + id +
+    '?rel=0&autoplay=1" title="' + (title || "فيديو") +
+    '" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture" allowfullscreen></iframe>';
+  document.querySelectorAll(".vcard").forEach(function (c) {
+    c.classList.toggle("is-active", c.dataset.vid === id);
+  });
+  const y = f.getBoundingClientRect().top + window.pageYOffset - 90;
+  window.scrollTo({ top: y, behavior: "smooth" });
+}
+document.querySelectorAll(".vcard").forEach(function (c) {
+  c.addEventListener("click", function () { playVideo(c.dataset.vid, c.dataset.title); });
+});
+document.querySelectorAll(".sbtn").forEach(function (b) {
+  b.addEventListener("click", function () {
+    const sl = document.getElementById("vslider");
+    if (sl) sl.scrollBy({ left: parseInt(b.dataset.dir, 10) * 300, behavior: "smooth" });
+  });
+});
 
 document.querySelectorAll("[data-course]").forEach(function (a) {
   a.addEventListener("click", function () {
