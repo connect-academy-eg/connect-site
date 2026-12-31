@@ -82,6 +82,58 @@ nav.main a:hover{color:var(--gold)}
 .spec-card li b{font-weight:700}
 .spec-card .foot{font-size:11.5px;color:#8496b0;padding:12px 0 10px;border-top:1px solid rgba(255,255,255,.1)}
 
+
+/* ===== B-style hero treatment ===== */
+.hero{background:linear-gradient(180deg,var(--cream),#fff);padding:52px 0 0}
+.hero .wrap{padding-bottom:40px}
+.hero h1{font-size:clamp(29px,3.6vw,47px);line-height:1.3;letter-spacing:-.6px;font-weight:800}
+.hero h1 .g{color:var(--gold)}
+.ribbon{background:var(--navy2);color:#cfdceb;font-size:13.5px;font-weight:700}
+.ribbon .wrap{display:flex;gap:24px;flex-wrap:wrap;padding:13px 22px;justify-content:center}
+.ribbon span{display:inline-flex;align-items:center;gap:8px}
+/* ===== specialty switcher ===== */
+.switch{background:#fff;border-bottom:1px solid var(--line);padding:15px 0 16px}
+.switch .wrap{display:flex;gap:14px;align-items:flex-start;flex-wrap:wrap}
+.swlabel{font-size:12px;font-weight:800;color:var(--gold);letter-spacing:1px;padding-top:7px;white-space:nowrap}
+.swchips{display:flex;flex-wrap:wrap;gap:7px;flex:1}
+.swchips a{font-size:12.5px;font-weight:700;border:1px solid var(--line);border-radius:999px;
+  padding:6px 12px;color:#39424f;background:#fff;display:inline-flex;align-items:center;gap:6px}
+.swchips a:hover{border-color:var(--gold);color:var(--gold)}
+.swchips a.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.swchips a.on:hover{color:#fff;border-color:var(--navy2)}
+.swnote{font-size:11.5px;color:var(--muted);margin:9px 0 0}
+/* ===== B-style proof ===== */
+.pq{display:grid;grid-template-columns:1.15fr .85fr;gap:18px;align-items:stretch}
+.qvc{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.qvc .vwrap{border-radius:0;aspect-ratio:16/9}
+.qvbadge{position:absolute;top:10px;inset-inline-start:10px;z-index:2;background:var(--gold);color:#241a00;
+  font-size:11px;font-weight:800;border-radius:5px;padding:2px 8px;letter-spacing:.5px}
+.qvbody{padding:16px 20px 18px;display:flex;flex-direction:column;gap:9px;flex:1}
+.qvbody p{margin:0;font-size:14.5px;color:#3d4757}
+.qvlink{display:inline-flex;align-items:center;gap:7px;align-self:flex-start;margin-top:auto;
+  color:var(--navy);font-weight:800;font-size:13.5px;border-bottom:2px solid var(--gold);padding-bottom:2px}
+.qblk{background:#fff;border:1px solid var(--line);border-radius:16px;padding:28px 26px;
+  display:flex;flex-direction:column;justify-content:center;position:relative}
+.qblk .mk{position:absolute;top:12px;inset-inline-end:22px;color:#e8d9a8;font-size:52px;font-weight:900;
+  line-height:1;font-family:Georgia,serif}
+.qblk p{margin:0;font-size:15px;line-height:1.85;color:#2b3444}
+.qblk .who{display:flex;align-items:center;gap:11px;margin-top:20px;padding-top:14px;border-top:1px solid var(--line)}
+.qblk .av{width:34px;height:34px;border-radius:50%;background:#eef2f8;display:grid;place-items:center;
+  font-weight:800;color:#41527a;font-size:13px}
+.qblk .who b{display:block;font-size:13.5px}
+.qblk .who em{display:block;font-size:11.5px;color:var(--muted);font-style:normal}
+.instr{display:flex;align-items:center;gap:14px;margin-top:16px;background:#fff;border:1px solid var(--line);
+  border-radius:14px;padding:14px 20px;flex-wrap:wrap}
+.instr .ph{width:46px;height:46px;border-radius:50%;background:linear-gradient(160deg,#12325c,#0a1e3c);
+  color:var(--gold2);display:grid;place-items:center;font-weight:800;flex:0 0 auto;font-size:14px}
+.instr b{display:block;font-size:15px}
+.instr .sub{display:block;font-size:12.5px;color:var(--muted);margin-top:2px}
+.instr .side{margin-inline-start:auto;font-size:12.5px;color:var(--muted)}
+@media (max-width:1000px){
+  .pq{grid-template-columns:1fr}
+  .instr .side{margin-inline-start:0}
+}
+
 /* ===== sections ===== */
 .sec{padding:58px 0;border-top:1px solid var(--line)}
 .sec>.wrap{display:grid;grid-template-columns:210px 1fr;gap:44px;align-items:start}
@@ -309,7 +361,7 @@ footer .fl{display:flex;gap:16px;flex-wrap:wrap}
   <div class="wrap">
     <div>
       <span class="eyebrow">زمالة <span class="ltr">MRCP(UK)</span> · تحضير Part 1</span>
-      <h1>الزمالة البريطانية للباطنة<br><span>دليل المراحل، وكورس <span class="nb">Part 1</span> بالتفصيل</span></h1>
+      <h1>الزمالة البريطانية للباطنة<br><span>دليل المراحل، وكورس <span class="nb"><span class="g ltr">Part 1</span></span> بالتفصيل</span></h1>
       <p class="lead">كل حاجة محتاج تعرفها عن الزمالة: مراحلها الثلاثة وتفاصيل كل امتحان من المصدر الرسمي، وبعدها كورس Part 1 من Connect Academy بكل ما فيه، من أول محاضرة لحد يوم الامتحان.</p>
       <div class="actions">
         <a href="#" class="btn btn-wa js-wa">كلمنا على واتساب</a>
@@ -337,6 +389,40 @@ footer .fl{display:flex;gap:16px;flex-wrap:wrap}
       <div class="foot">التفاصيل والمصادر الرسمية في القسم اللي بعده.</div>
     </aside>
   </div>
+</section>
+
+<div class="ribbon">
+  <div class="wrap">
+    <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg> محاضرات لايف ومسجلة</span>
+    <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg> تطبيق Connect Smart</span>
+    <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg> متابعة حتى حجز الامتحان</span>
+    <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg> جروب مع المحاضر</span>
+  </div>
+</div>
+
+<section class="switch" id="tracks">
+  <div class="wrap">
+    <span class="swlabel">التخصصات</span>
+    <div class="swchips">
+        <a class="on" href="/connect-site/c/">MRCP Part 1</a>
+        <a class="on" href="/connect-site/c/mrcog/">MRCOG Part 1</a>
+        <a href="https://wa.me/201002551052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%20MRCP%20Part%202%20%D9%85%D8%B9%20Connect%20Academy." target="_blank" rel="noopener">MRCP Part 2</a>
+        <a href="https://wa.me/201002551052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%20PACES%20%D9%85%D8%B9%20Connect%20Academy." target="_blank" rel="noopener">PACES</a>
+        <a href="https://wa.me/201002551052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%20MRCOG%20Part%202%20%D9%85%D8%B9%20Connect%20Academy." target="_blank" rel="noopener">MRCOG Part 2</a>
+        <a href="https://wa.me/201002551052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%20MRCPCH%20%D9%85%D8%B9%20Connect%20Academy." target="_blank" rel="noopener">MRCPCH</a>
+        <a href="https://wa.me/201002551052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%20MRCS%20%D9%85%D8%B9%20Connect%20Academy." target="_blank" rel="noopener">MRCS</a>
+        <a href="https://wa.me/201002551052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%20FRCS%20%D9%85%D8%B9%20Connect%20Academy." target="_blank" rel="noopener">FRCS</a>
+        <a href="https://wa.me/201002551052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%20FRCR%20%D9%85%D8%B9%20Connect%20Academy." target="_blank" rel="noopener">FRCR</a>
+        <a href="https://wa.me/201002551052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%20MRCEM%20%D9%85%D8%B9%20Connect%20Academy." target="_blank" rel="noopener">MRCEM</a>
+        <a href="https://wa.me/201002551052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%20MRCPsych%20%D9%85%D8%B9%20Connect%20Academy." target="_blank" rel="noopener">MRCPsych</a>
+        <a href="https://wa.me/201002551052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%20MFDS%20%D9%85%D8%B9%20Connect%20Academy." target="_blank" rel="noopener">MFDS</a>
+        <a href="https://wa.me/201002551052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%20INBDE%20%D9%85%D8%B9%20Connect%20Academy." target="_blank" rel="noopener">INBDE</a>
+        <a href="https://wa.me/201002551052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%20UKMLA%20%D9%85%D8%B9%20Connect%20Academy." target="_blank" rel="noopener">UKMLA</a>
+        <a href="https://wa.me/201002551052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%20SCA%20%D9%85%D8%B9%20Connect%20Academy." target="_blank" rel="noopener">SCA</a>
+        <a href="https://wa.me/201002551052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%20FRCA/MCAI%20%D9%85%D8%B9%20Connect%20Academy." target="_blank" rel="noopener">FRCA/MCAI</a>
+    </div>
+  </div>
+  <div class="wrap"><p class="swnote">MRCP Part 1 و MRCOG Part 1 صفحاتهم جاهزة. باقي التخصصات بنجهز صفحاتها بنفس الشكل، ولحد ما تنزل تقدر تسأل عن أي واحد منهم على واتساب.</p></div>
 </section>
 
 <section class="sec" id="exam">
@@ -379,7 +465,7 @@ footer .fl{display:flex;gap:16px;flex-wrap:wrap}
           <dt>عدد الأسئلة</dt><dd><span class="em"><span class="ltr">200</span> سؤال</span> على ورقتين، كل ورقة <span class="ltr">100</span> سؤال بنظام <span class="ltr">Best of Five</span>، والإجابة الصح بدرجة واحدة وبدون خصم للإجابة الغلط.</dd>
           <dt>المدة</dt><dd><span class="ltr">3</span> ساعات لكل ورقة، والورقتان في يوم واحد.</dd>
           <dt>طريقة النجاح</dt><dd>مفيش عدد ثابت من الإجابات الصح للنجاح. النتيجة بتتحسب بمعادلة إحصائية <bdi>(equating)</bdi> وبتطلع كـ <span class="ltr">scaled score</span>، والدرجة المطلوبة للنجاح من دايت <span class="ltr"><span class="ltr">2026/1</span></span> هي <span class="em ltr">450</span>.</dd>
-          <dt>المكان والمواعيد</dt><dd><span class="ltr">3</span> مرات في السنة: يناير ومايو وسبتمبر. بتتعقد في بريطانيا وفي مراكز دولية خارجها، ومنها <b>القاهرة</b>.</dd>
+          <dt>المكان والمواعيد</dt><dd><span class="ltr">3</span> مرات في السنة: يناير ومايو وسبتمبر، في بريطانيا وفي مراكز دولية خارجها ومنها <b>القاهرة</b>. الدايت الجاي المتاح للحجز هو <span class="em"><span class="ltr">26</span> مايو <span class="ltr">2027</span></span>، والتقديم عليه من <span class="ltr">9</span> لـ <span class="ltr">16</span> مارس <span class="ltr">2027</span>. دايت <span class="ltr">20</span> يناير <span class="ltr">2027</span> اتقفل تقديمه في <span class="ltr">3</span> نوفمبر <span class="ltr">2026</span>.</dd>
         </dl>
       </div>
 
@@ -391,7 +477,7 @@ footer .fl{display:flex;gap:16px;flex-wrap:wrap}
           <dt>عدد الأسئلة</dt><dd><span class="em"><span class="ltr">200</span> سؤال</span> على ورقتين، كل ورقة <span class="ltr">100</span> سؤال <span class="ltr">Best of Five</span>.</dd>
           <dt>المدة</dt><dd><span class="ltr">3</span> ساعات لكل ورقة، والورقتان في يوم واحد.</dd>
           <dt>طريقة النجاح</dt><dd>نفس نظام المعادلة، والدرجة المطلوبة من دايت <span class="ltr"><span class="ltr">2026/1</span></span> هي <span class="em ltr">444</span>.</dd>
-          <dt>المكان والمواعيد</dt><dd><span class="ltr">3</span> مرات في السنة، في بريطانيا ومراكز دولية. ومن دايت <span class="ltr"><span class="ltr">2026/02</span></span> الامتحان بيتعقد داخل المراكز.</dd>
+          <dt>المكان والمواعيد</dt><dd><span class="ltr">3</span> مرات في السنة، في بريطانيا ومراكز دولية، ومن دايت <span class="ltr"><span class="ltr">2026/02</span></span> الامتحان بيتعقد داخل المراكز. الدايت الجاي المتاح للحجز هو <span class="em"><span class="ltr">7</span> يوليو <span class="ltr">2027</span></span>، والتقديم عليه من <span class="ltr">20</span> لـ <span class="ltr">27</span> أبريل <span class="ltr">2027</span>.</dd>
         </dl>
       </div>
 
@@ -402,7 +488,7 @@ footer .fl{display:flex;gap:16px;flex-wrap:wrap}
           <dt>نوع الامتحان</dt><dd>امتحان سريري في مستشفى أو مركز مهارات: <span class="em"><span class="ltr">5</span> محطات</span> و<span class="ltr">8</span> مقابلات مرضى، وفي كل محطة مُمتحنان مستقلان بيقيّموا <span class="ltr">7</span> مهارات أساسية.</dd>
           <dt>المدة</dt><dd>نصف يوم. <span class="ltr">20</span> دقيقة لكل محطة، و<span class="ltr">5</span> دقايق بين كل محطة واللي بعدها.</dd>
           <dt>طريقة النجاح</dt><dd>لازم تجيب <span class="em ltr">126</span> درجة إجمالًا، <b>وحد أدنى في كل مهارة لوحدها</b>: <span class="ltr">A 16</span>، <span class="ltr">B 14</span>، <span class="ltr">C 11</span>، <span class="ltr">D 15</span>، <span class="ltr">E 20</span>، <span class="ltr">F 10</span>، <span class="ltr">G 28</span>.</dd>
-          <dt>المكان والمواعيد</dt><dd><span class="ltr">3</span> مرات في السنة، وكل دايت بيتم على فترة أسابيع مش يوم واحد. فيه مراكز في بريطانيا وخارجها، ومنها <b>القاهرة والإسكندرية</b>.</dd>
+          <dt>المكان والمواعيد</dt><dd><span class="ltr">3</span> مرات في السنة، وكل دايت بيتم على فترة أسابيع مش يوم واحد. فيه مراكز في بريطانيا وخارجها، ومنها <b>القاهرة والإسكندرية</b>. دايت القاهرة القادم في <span class="ltr">30</span> يناير – <span class="ltr">4</span> فبراير <span class="ltr">2027</span>، والدايت اللي بعده التقديم عليه بيفتح <span class="ltr">9</span> فبراير <span class="ltr">2027</span> وفترة الامتحان من أواخر مايو لأغسطس <span class="ltr">2027</span>.</dd>
           <dt>شرط الدخول</dt><dd>النجاح في Part 1 و Part 2 Written.</dd>
         </dl>
       </div>
@@ -531,31 +617,36 @@ footer .fl{display:flex;gap:16px;flex-wrap:wrap}
     </div>
     <div class="body">
       <h3>مين بيدرّس، ومين نجح معاه</h3>
-      <div class="inst">
-        <div class="card who">
-          <div class="mono">SN</div>
-          <h3>د. شريف نجم</h3>
-          <p class="role">محاضر كورسات MRCP في Connect Academy</p>
-          <ul>
-            <li>حاصل على الزمالة <b>MRCP Part 1 &amp; Part 2</b></li>
-            <li><b>Examiner</b> في الزمالة</li>
-            <li>خبرة تدريس طويلة في منهج الباطنة</li>
-          </ul>
-        </div>
-        <div class="card">
+      <div class="pq">
+        <article class="qvc">
           <div class="vwrap" id="vwrap">
             <div class="vposter" id="vposter" data-vid="VLFPicF8HsI">
-              <img src="https://i.ytimg.com/vi/VLFPicF8HsI/mqdefault.jpg" alt="" width="320" height="180" loading="lazy" decoding="async">
+              <img src="https://i.ytimg.com/vi/VLFPicF8HsI/maxresdefault.jpg" alt="قصة نجاح د. تسنيم في MRCP" width="320" height="180" loading="lazy" decoding="async">
+              <span class="qvbadge ltr">MRCP</span>
               <span class="play" aria-hidden="true"><i></i></span>
               <span class="cap">د. تسنيم: تجربتها مع كورس MRCP في Connect Academy</span>
             </div>
           </div>
-          <div class="quote" style="margin-top:14px">
-            <span class="ltr" style="display:block">Very decent people with an extremely organized schedule and great doctors mashAllah</span>
-            <span class="ar">من كلام د. عروج بعد ما خلصت معانا.</span>
+          <div class="qvbody">
+            <p><b>د. تسنيم</b> نجحت في <span class="ltr">MRCP</span>. بتقول إن محاضرات كونكت أدتها الأساس اللي احتاجته، وإن قصص نجاح المجموعة خلّتها تتأكد إن الحلم ممكن.</p>
+            <a class="qvlink" href="https://www.youtube.com/watch?v=VLFPicF8HsI" target="_blank" rel="noopener">شاهد شهادتها كاملة
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+            </a>
           </div>
-          <div class="byline"><span class="av">ع</span> <span>د. عروج أسامة الشراوعي</span></div>
-        </div>
+        </article>
+        <article class="qblk">
+          <span class="mk">”</span>
+          <p class="ltr" style="text-align:left;direction:ltr">Very decent people with an extremely organized schedule and great doctors mashAllah</p>
+          <div class="who">
+            <span class="av">A</span>
+            <span><b class="ltr">Areeg Osama Al Shaarawy</b><em>طبيبة · تقييم على صفحة كونكت</em></span>
+          </div>
+        </article>
+      </div>
+      <div class="instr">
+        <span class="ph">SN</span>
+        <span><b>د. شريف نجم</b><span class="sub">محاضر كورسات <span class="ltr">MRCP Part 1 &amp; Part 2</span></span><span class="sub"><b class="ltr">Examiner</b> في الزمالة</span></span>
+        <span class="side">محاضرات لايف + جروب واتساب مباشر مع المحاضر</span>
       </div>
       <div class="stats">
         <div><b class="ltr">+95%</b><small>نسبة نجاح تتجاوز</small></div>
