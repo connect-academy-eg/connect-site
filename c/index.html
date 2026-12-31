@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>زمالة MRCP: دليل المراحل وكورس Part 1 | Connect Academy</title>
-<meta name="description" content="دليل مختصر لزمالة MRCP(UK): مراحلها الثلاثة وتفاصيل كل امتحان، وكورس MRCP Part 1 من Connect Academy: 25 محاضرة، بنك أسئلة، وامتحانات تجريبية.">
+<title>Connect Academy — كورسات الزمالة الطبية</title>
+<meta name="description" content="كل تخصصات الزمالة الطبية في مكان واحد: بيانات الامتحان من المصدر الرسمي، والكورس اللي بيجهّزك له.">>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
@@ -332,7 +332,39 @@ footer .fl{display:flex;gap:16px;flex-wrap:wrap}
 .swparts a.on:hover{color:#241a00}
 .swlabel2{font-size:12px;font-weight:800;color:var(--muted);letter-spacing:1px;white-space:nowrap;padding-top:7px}
 
+
+/* ===== stage selector ===== */
+.stagetabs{display:flex;gap:8px;overflow-x:auto;padding:2px 0 12px;margin:2px 0 16px;border-bottom:1px solid var(--line);
+  scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.stagetabs::-webkit-scrollbar{display:none}
+.stagetab{flex:none;font:inherit;font-size:13px;font-weight:800;color:#39424f;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:8px 18px;cursor:pointer;white-space:nowrap;transition:background .15s,color .15s,border-color .15s}
+.stagetab:hover{border-color:var(--gold);color:var(--gold)}
+.stagetab.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.stagepanel{display:none}
+.stagepanel.on{display:block}
+@media(max-width:820px){.stagetab{font-size:12.5px;padding:7px 15px}}
 /* ===== track picker (single control) ===== */
+.pkacts{display:inline-flex;align-items:center;gap:8px;flex:none}
+.pkic{width:38px;height:38px;display:inline-flex;align-items:center;justify-content:center;
+  border:1px solid var(--line);border-radius:11px;background:var(--cream);color:var(--navy);cursor:pointer;
+  transition:border-color .15s,color .15s,background .15s}
+.pkic:hover{border-color:var(--gold);color:var(--gold);background:#fff}
+.pkic svg{width:17px;height:17px;display:block}
+.pkleft{display:flex;align-items:center;gap:12px;min-width:0}
+.pkhomebtn{text-decoration:none}
+@media(max-width:820px){.pkleft{gap:10px}}
+
+.pkic.pktoggle{cursor:pointer}
+.pkbtn:hover .pkic{border-color:#d9cfa9}
+@media(max-width:820px){.pkic{width:34px;height:34px;border-radius:10px}.pkic svg{width:16px;height:16px}}
+
+.pkhome{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px;
+  padding:8px 12px;border:1px dashed var(--line);border-radius:11px;background:#fbfaf6;
+  font-size:12.5px;font-weight:800;color:var(--navy)}
+.pkhome:hover{border-color:var(--gold);color:var(--gold)}
+.pkhome span.go{font-size:10.5px;font-weight:700;color:var(--muted)}
+
 .picker{background:#fff;border-bottom:1px solid var(--line);padding:14px 0}
 .pk{position:relative;border-bottom:0;padding:0}
 .pk .pkbtn::before{content:none;display:none}
@@ -375,7 +407,6 @@ details[open] .pkchev{transform:rotate(180deg)}
 </style>
 </head>
 <body>
-
 <div class="top">
   <div class="wrap">
     <div><a href="mailto:info@connectmedical.academy">info@connectmedical.academy</a><span class="sep">|</span><a href="tel:+201002551052" class="ltr">+20 100 255 1052</a></div>
@@ -385,392 +416,88 @@ details[open] .pkchev{transform:rotate(180deg)}
 
 <header>
   <div class="wrap">
-    <a class="logo" href="#top" aria-label="Connect Academy"><img src="data:image/png;base64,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" alt="Connect Academy" width="250" height="65"></a>
+    <a class="logo" href="/connect-site/c/" aria-label="Connect Academy"><img src="data:image/png;base64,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" alt="Connect Academy" width="250" height="65"></a>
     <nav class="main">
-      <a href="#exam">الزمالة</a>
-      <a href="#stages">المراحل</a>
-      <a href="#course">الكورس</a>
-      <a href="#instructor">المحاضر</a>
-      <a href="#faq">الأسئلة</a>
+      <a href="#specs">التخصصات</a>
+      <a href="#how">إزاي تبدأ</a>
+      <a href="https://wa.me/201002551052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%D8%A7%D8%AA%20Connect%20Academy." target="_blank" rel="noopener">واتساب</a>
     </nav>
-    <a href="#cta" class="btn btn-gold hcta">احجز مكانك</a>
+    <a href="https://wa.me/201002551052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%D8%A7%D8%AA%20Connect%20Academy." target="_blank" rel="noopener" class="btn btn-gold hcta">كلمنا على واتساب</a>
   </div>
 </header>
 
-<div class="chips" id="top">
+<style>
+.hhero{background:linear-gradient(180deg,#f7f5ef 0%,#fff 100%);border-bottom:1px solid var(--line);padding:44px 0 34px}
+.hhero h1{margin:0 0 10px;font-size:clamp(26px,3.4vw,40px);line-height:1.3;color:var(--navy)}
+.hhero h1 em{font-style:normal;color:var(--gold)}
+.hhero p{margin:0;max-width:620px;color:#465064;font-size:15.5px;line-height:1.9}
+.hhero .hcta2{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.hsec{padding:34px 0 10px}
+.hsec h2{font-size:20px;color:var(--navy);margin:0 0 4px}
+.hsec .sub{color:var(--muted);font-size:13.5px;margin-bottom:18px}
+.hg{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.hcard{border:1px solid var(--line);border-radius:16px;background:#fff;padding:16px 16px 14px;
+  transition:border-color .15s,box-shadow .15s}
+.hcard:hover{border-color:var(--gold);box-shadow:0 18px 34px -26px rgba(12,27,58,.55)}
+.hcard .htop{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.hname{font-size:17px;font-weight:800;color:var(--navy);letter-spacing:.2px}
+.hname:hover{color:var(--gold)}
+.hgo{font-size:10.5px;font-weight:800;color:var(--muted);border:1px solid var(--line);border-radius:999px;padding:3px 9px;flex:none}
+.hcard.has .hgo{color:#241a00;background:var(--gold);border-color:var(--gold)}
+.hdesc{margin-top:6px;font-size:12.5px;color:#55607a;line-height:1.7}
+.hparts{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.hparts a{font-size:11.5px;font-weight:800;border:1px solid var(--line);border-radius:999px;padding:4px 10px;color:#39424f;background:#fbfaf6}
+.hparts a:hover{border-color:var(--gold);color:var(--gold)}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:6px}
+.hstep{border:1px solid var(--line);border-radius:16px;padding:16px;background:#fff}
+.hstep b{display:block;color:var(--gold);font-size:12px;letter-spacing:1px;margin-bottom:6px}
+.hstep span{font-size:13.5px;color:#39424f;line-height:1.85}
+@media(max-width:980px){.hg{grid-template-columns:repeat(2,1fr)}.how{grid-template-columns:1fr}}
+@media(max-width:640px){.hg{grid-template-columns:1fr}.hhero{padding:30px 0 24px}}
+</style>
+
+<div class="hhero">
   <div class="wrap">
-    <a href="#exam">الزمالة</a>
-    <a href="#stages">المراحل الثلاثة</a>
-    <a href="#course">تفاصيل الكورس</a>
-    <a href="#instructor">المحاضر</a>
-    <a href="#bonus">الهدايا</a>
-    <a href="#faq">أسئلة شائعة</a>
+    <h1>كل تخصصات الزمالة <em>في مكان واحد</em></h1>
+    <p>اختار تخصصك من تحت، وكل مسار فيه صفحته التفصيلية: بيانات الامتحان من المصدر الرسمي، والكورس اللي بيجهّزك له. المسارات اللي صفحتها لسه بتتبني، بنجهّزها على واتساب على طول.</p>
+    <div class="hcta2">
+      <a href="#specs" class="btn btn-gold">شوف التخصصات</a>
+      <a href="https://wa.me/201002551052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%D8%A7%D8%AA%20Connect%20Academy." target="_blank" rel="noopener" class="btn btn-wa">اسأل على واتساب</a>
+    </div>
   </div>
 </div>
 
-<section class="hero">
+<section class="hsec" id="specs">
   <div class="wrap">
-    <div>
-      <span class="eyebrow">زمالة <span class="ltr">MRCP(UK)</span> · تحضير Part 1</span>
-      <h1>الزمالة البريطانية للباطنة<br><span>دليل المراحل، وكورس <span class="nb"><span class="g ltr">Part 1</span></span> بالتفصيل</span></h1>
-      <p class="lead">كل حاجة محتاج تعرفها عن الزمالة: مراحلها الثلاثة وتفاصيل كل امتحان من المصدر الرسمي، وبعدها كورس Part 1 من Connect Academy بكل ما فيه، من أول محاضرة لحد يوم الامتحان.</p>
-      <div class="actions">
-        <a href="#" class="btn btn-wa js-wa">كلمنا على واتساب</a>
-        <a href="#cta" class="btn btn-ghost">سجّل بياناتك</a>
-      </div>
-      <div class="mini">
-        <span><b>25</b> محاضرة لايف ومسجلة</span>
-        <span><b>+3,000</b> سؤال</span>
-        <span><b>+10</b> امتحانات تجريبية</span>
-        <span>نسبة نجاح تتجاوز <b class="ltr">95%</b></span>
-      </div>
-    </div>
-
-    <aside class="spec-card">
-      <h2>Part 1 في سطور</h2>
-      <p class="sub">من بيانات الامتحان الرسمية</p>
-      <ul>
-        <li><span>عدد الأسئلة</span><b><span class="ltr">200</span> سؤال</b></li>
-        <li><span>عدد الأوراق</span><b>ورقتان</b></li>
-        <li><span>مدة كل ورقة</span><b><span class="ltr">3</span> ساعات</b></li>
-        <li><span>نوع الأسئلة</span><b class="ltr">Best of Five</b></li>
-        <li><span>مواعيده</span><b><span class="ltr">3</span> مرات في السنة</b></li>
-        <li><span>في مصر</span><b>القاهرة</b></li>
-      </ul>
-      <div class="foot">التفاصيل والمصادر الرسمية في القسم اللي بعده.</div>
-    </aside>
-  </div>
-</section>
-
-<div class="ribbon">
-  <div class="wrap">
-    <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg> محاضرات لايف ومسجلة</span>
-    <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg> تطبيق Connect Smart</span>
-    <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg> متابعة حتى حجز الامتحان</span>
-    <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg> جروب مع المحاضر</span>
-  </div>
-</div>
-
-<section class="picker" id="tracks">
-  <div class="wrap">
-    <details class="pk">
-      <summary class="pkbtn">
-        <span class="pkcur"><span class="pklab">المسار الحالي</span><b><span class="ltr">MRCP</span> <span class="pkmid">·</span> <span class="ltr">Part 1</span></b></span>
-        <span class="pkchange">تغيير المسار<svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8"><path d="M6 9l6 6 6-6"/></svg></span>
-      </summary>
-      <div class="pkpanel">
-        <div class="pkready">
-          <div class="pkrow on"><a class="pklink" href="/connect-site/c/"><span>MRCP</span><span class="go">صفحة</span></a><div class="pkparts"><a class="on" href="/connect-site/c/">Part 1</a><a class="" href="/connect-site/c/mrcp-part2/">Part 2</a><a class="" href="/connect-site/c/paces/">PACES</a></div></div>
-          <div class="pkrow"><a class="pklink" href="/connect-site/c/mrcog/"><span>MRCOG</span><span class="go">صفحة</span></a><div class="pkparts"><a class="" href="/connect-site/c/mrcog/">Part 1</a><a class="" href="/connect-site/c/mrcog-part2/">Part 2</a></div></div>
-          <div class="pkrow"><a class="pklink" href="https://wa.me/201002551052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%20FRCA%20%D9%85%D8%B9%20Connect%20Academy." target="_blank" rel="noopener"><span>FRCA</span><span class="go">واتساب</span></a><div class="pkparts"><a class="" href="https://wa.me/201002551052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%20FRCA%20Primary%20%D9%85%D8%B9%20Connect%20Academy." target="_blank" rel="noopener">FRCA Primary</a><a class="" href="https://wa.me/201002551052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%20MCAI%20%D9%85%D8%B9%20Connect%20Academy." target="_blank" rel="noopener">MCAI</a></div></div>
-        <div class="pkrow"><a class="pklink" href="/connect-site/c/mrcpch/"><span>MRCPCH</span><span class="go">صفحة</span></a></div>
-        </div>
-                  
-        <div class="pkmore"><span class="pklab2">باقي التخصصات على واتساب</span>
-          <a href="https://wa.me/201002551052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%20MRCS%20%D9%85%D8%B9%20Connect%20Academy." target="_blank" rel="noopener">MRCS</a>
-          <a href="https://wa.me/201002551052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%20FRCS%20%D9%85%D8%B9%20Connect%20Academy." target="_blank" rel="noopener">FRCS</a>
-          <a href="https://wa.me/201002551052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%20FRCR%20%D9%85%D8%B9%20Connect%20Academy." target="_blank" rel="noopener">FRCR</a>
-          <a href="https://wa.me/201002551052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%20MRCEM%20%D9%85%D8%B9%20Connect%20Academy." target="_blank" rel="noopener">MRCEM</a>
-          <a href="https://wa.me/201002551052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%20MRCPsych%20%D9%85%D8%B9%20Connect%20Academy." target="_blank" rel="noopener">MRCPsych</a>
-          <a href="https://wa.me/201002551052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%20MFDS%20%D9%85%D8%B9%20Connect%20Academy." target="_blank" rel="noopener">MFDS</a>
-          <a href="https://wa.me/201002551052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%20INBDE%20%D9%85%D8%B9%20Connect%20Academy." target="_blank" rel="noopener">INBDE</a>
-          <a href="https://wa.me/201002551052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%20UKMLA%20%D9%85%D8%B9%20Connect%20Academy." target="_blank" rel="noopener">UKMLA</a>
-          <a href="https://wa.me/201002551052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%20SCE%20%D9%85%D8%B9%20Connect%20Academy." target="_blank" rel="noopener">SCE</a>
-        </div>
-        <p class="pkfoot">MRCP (Part 1 وPart 2 وPACES) وMRCOG (Part 1 وPart 2) صفحاتهم جاهزة. باقي التخصصات بنجهز صفحاتها بنفس الشكل، ولحد ما تنزل تقدر تسأل عن أي واحد منهم على واتساب.</p>
-      </div>
-    </details>
-  </div>
-</section>
-
-<section class="sec" id="exam">
-  <div class="wrap">
-    <div class="side">
-      <div class="n">01</div>
-      <h2>الزمالة</h2>
-      <div class="rule"></div>
-    </div>
-    <div class="body">
-      <h3>إيه هي زمالة <span class="ltr">MRCP(UK)</span>؟</h3>
-      <p>زمالة الكليات الملكية الثلاث للأطباء في بريطانيا (لندن وجلاسجو وإدنبره)، وامتحاناتها تُدار عن طريق <span class="ltr">The Federation of the Royal Colleges of Physicians of the UK</span>. بتتكوّن من تلات مراحل، كل مرحلة بتفتح اللي بعدها: <b>Part 1</b> التحريري الأول، <b>Part 2 Written</b> التحريري الثاني، وبعدهم <b>PACES</b> الامتحان السريري.</p>
-      <p>الزمالة معترف بيها دوليًا، وهي الطريق المعتاد للدخول في التدريب التخصصي في الباطنة في بريطانيا <bdi>(ST3)</bdi>، وبيفيدك برضه لو شغال أو ناوي تشتغل في الخليج أو أي مكان بيطلب المعيار البريطاني.</p>
-
-      <h4>مين محتاجها؟</h4>
-      <div class="cgrid">
-        <div class="citem"><h4 style="margin-top:0">طبيب باطنة في التدريب</h4><p>محتاج الزمالة عشان يكمل للتدريب التخصصي ويفتح باب <span class="ltr">ST3</span>.</p></div>
-        <div class="citem"><h4 style="margin-top:0">طبيب عايز شهادة دولية</h4><p>الشهادة بتتقبل كمعيار كفاءة في مستشفيات وبرامج تدريب خارج مصر.</p></div>
-      </div>
+    <h2>التخصصات</h2>
+    <div class="sub">دوس على اسم المسار تشوف صفحته، أو كلّمنا على واتساب لو لسه مش لاقي اللي بتدور عليه.</div>
+    <div class="hg">
+      <div class="hcard has"><div class="htop"><a class="hname" href="/connect-site/c/mrcp/">MRCP</a><span class="hgo">صفحة</span></div><div class="hdesc">الزمالة البريطانية للباطنة</div><div class="hparts"><a href="/connect-site/c/mrcp/">Part 1</a><a href="/connect-site/c/mrcp-part2/">Part 2</a><a href="/connect-site/c/paces/">PACES</a></div></div>
+      <div class="hcard has"><div class="htop"><a class="hname" href="/connect-site/c/mrcog/">MRCOG</a><span class="hgo">صفحة</span></div><div class="hdesc">زمالة النساء والتوليد</div><div class="hparts"><a href="/connect-site/c/mrcog/">Part 1</a><a href="/connect-site/c/mrcog-part2/">Part 2</a><a href="https://wa.me/201002551052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%20MRCOG%20Part%203%20%D9%85%D8%B9%20Connect%20Academy." target="_blank" rel="noopener">Part 3</a></div></div>
+      <div class="hcard has"><div class="htop"><a class="hname" href="/connect-site/c/mrcpch/">MRCPCH</a><span class="hgo">صفحة</span></div><div class="hdesc">زمالة طب الأطفال</div></div>
+      <div class="hcard"><div class="htop"><a class="hname" href="https://wa.me/201002551052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%20FRCA%20Primary%20%D9%85%D8%B9%20Connect%20Academy.">FRCA</a><span class="hgo wa">واتساب</span></div><div class="hdesc">زمالة التخدير</div><div class="hparts"><a href="https://wa.me/201002551052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%20FRCA%20Primary%20%D9%85%D8%B9%20Connect%20Academy." target="_blank" rel="noopener">FRCA Primary</a><a href="https://wa.me/201002551052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%20MCAI%20%D9%85%D8%B9%20Connect%20Academy." target="_blank" rel="noopener">MCAI</a></div></div>
+      <div class="hcard"><div class="htop"><a class="hname" href="https://wa.me/201002551052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%20MRCS%20%D9%85%D8%B9%20Connect%20Academy." target="_blank" rel="noopener">MRCS</a><span class="hgo wa">واتساب</span></div><div class="hdesc">زمالة الجراحين الملكية</div></div>
+      <div class="hcard"><div class="htop"><a class="hname" href="https://wa.me/201002551052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%20FRCS%20%D9%85%D8%B9%20Connect%20Academy." target="_blank" rel="noopener">FRCS</a><span class="hgo wa">واتساب</span></div><div class="hdesc">زمالة الجراحين التخصصية</div></div>
+      <div class="hcard"><div class="htop"><a class="hname" href="https://wa.me/201002551052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%20FRCR%20%D9%85%D8%B9%20Connect%20Academy." target="_blank" rel="noopener">FRCR</a><span class="hgo wa">واتساب</span></div><div class="hdesc">زمالة الأشعة</div></div>
+      <div class="hcard"><div class="htop"><a class="hname" href="https://wa.me/201002551052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%20MRCEM%20%D9%85%D8%B9%20Connect%20Academy." target="_blank" rel="noopener">MRCEM</a><span class="hgo wa">واتساب</span></div><div class="hdesc">زمالة طب الطوارئ</div></div>
+      <div class="hcard"><div class="htop"><a class="hname" href="https://wa.me/201002551052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%20MRCPsych%20%D9%85%D8%B9%20Connect%20Academy." target="_blank" rel="noopener">MRCPsych</a><span class="hgo wa">واتساب</span></div><div class="hdesc">زمالة الطب النفسي</div></div>
+      <div class="hcard"><div class="htop"><a class="hname" href="https://wa.me/201002551052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%20MFDS%20%D9%85%D8%B9%20Connect%20Academy." target="_blank" rel="noopener">MFDS</a><span class="hgo wa">واتساب</span></div><div class="hdesc">زمالة طب الأسنان</div></div>
+      <div class="hcard"><div class="htop"><a class="hname" href="https://wa.me/201002551052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%20INBDE%20%D9%85%D8%B9%20Connect%20Academy." target="_blank" rel="noopener">INBDE</a><span class="hgo wa">واتساب</span></div><div class="hdesc">امتحان طب الأسنان الأمريكي</div></div>
+      <div class="hcard"><div class="htop"><a class="hname" href="https://wa.me/201002551052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%20UKMLA%20%D9%85%D8%B9%20Connect%20Academy." target="_blank" rel="noopener">UKMLA</a><span class="hgo wa">واتساب</span></div><div class="hdesc">امتحان الترخيص البريطاني</div></div>
+      <div class="hcard"><div class="htop"><a class="hname" href="https://wa.me/201002551052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%20SCE%20%D9%85%D8%B9%20Connect%20Academy." target="_blank" rel="noopener">SCE</a><span class="hgo wa">واتساب</span></div><div class="hdesc">امتحان الاستشارات التخصصي</div></div>
     </div>
   </div>
 </section>
 
-<section class="sec" id="stages">
+<section class="hsec" id="how">
   <div class="wrap">
-    <div class="side">
-      <div class="n">02</div>
-      <h2>المراحل الثلاثة بالتفصيل</h2>
-      <div class="rule"></div>
+    <h2>إزاي تبدأ</h2>
+    <div class="sub">نفس الطريقة في كل مسار.</div>
+    <div class="how">
+      <div class="hstep"><b>01</b><span>اختار تخصصك والجزء اللي بتجهّزه.</span></div>
+      <div class="hstep"><b>02</b><span>اقرا بيانات الامتحان ومواعيد التقديم من المصدر الرسمي على صفحة المسار.</span></div>
+      <div class="hstep"><b>03</b><span>كلّمنا على واتساب ونحدد معاك خطة المذاكرة والكورس المناسب.</span></div>
     </div>
-    <div class="body">
-      <h3>كل مرحلة، وكل تفاصيل امتحانها</h3>
-      <p>كل اللي جاي متأكد من صفحات الامتحانات الرسمية على <span class="ltr">thefederation.uk</span>، ومراجَع بتاريخ 31 ديسمبر 2026. الأرقام كلها من عندهم مش من أي مصدر تاني.</p>
-
-      <div class="stage">
-        <div class="hd"><span class="tag">Part 1</span><h3>الامتحان التحريري الأول</h3></div>
-        <p class="goal">أول خطوة، وبيدخلها الطبيب بعد 12 شهر خبرة على الأقل من التخرج.</p>
-        <dl class="spec">
-          <dt>نوع الامتحان</dt><dd>تحريري محوسب <bdi>(computer-based)</bdi> في مركز اختبار معتمد، وبدون صور.</dd>
-          <dt>عدد الأسئلة</dt><dd><span class="em"><span class="ltr">200</span> سؤال</span> على ورقتين، كل ورقة <span class="ltr">100</span> سؤال بنظام <span class="ltr">Best of Five</span>، والإجابة الصح بدرجة واحدة وبدون خصم للإجابة الغلط.</dd>
-          <dt>المدة</dt><dd><span class="ltr">3</span> ساعات لكل ورقة، والورقتان في يوم واحد.</dd>
-          <dt>طريقة النجاح</dt><dd>مفيش عدد ثابت من الإجابات الصح للنجاح. النتيجة بتتحسب بمعادلة إحصائية <bdi>(equating)</bdi> وبتطلع كـ <span class="ltr">scaled score</span>، والدرجة المطلوبة للنجاح من دايت <span class="ltr"><span class="ltr">2026/1</span></span> هي <span class="em ltr">450</span>.</dd>
-          <dt>المكان والمواعيد</dt><dd><span class="ltr">3</span> مرات في السنة: يناير ومايو وسبتمبر، في بريطانيا وفي مراكز دولية خارجها ومنها <b>القاهرة</b>. الدايت الجاي المتاح للحجز هو <span class="em"><span class="ltr">26</span> مايو <span class="ltr">2027</span></span>، والتقديم عليه من <span class="ltr">9</span> لـ <span class="ltr">16</span> مارس <span class="ltr">2027</span>. دايت <span class="ltr">20</span> يناير <span class="ltr">2027</span> اتقفل تقديمه في <span class="ltr">3</span> نوفمبر <span class="ltr">2026</span>.</dd>
-        </dl>
-      </div>
-
-      <div class="stage">
-        <div class="hd"><span class="tag">Part 2</span><h3>الامتحان التحريري الثاني</h3></div>
-        <p class="goal">بعد النجاح في Part 1، وبيركز على القرار السريري والتعامل مع الحالة.</p>
-        <dl class="spec">
-          <dt>نوع الامتحان</dt><dd>تحريري محوسب في مركز اختبار، وأسئلته بتشمل صور.</dd>
-          <dt>عدد الأسئلة</dt><dd><span class="em"><span class="ltr">200</span> سؤال</span> على ورقتين، كل ورقة <span class="ltr">100</span> سؤال <span class="ltr">Best of Five</span>.</dd>
-          <dt>المدة</dt><dd><span class="ltr">3</span> ساعات لكل ورقة، والورقتان في يوم واحد.</dd>
-          <dt>طريقة النجاح</dt><dd>نفس نظام المعادلة، والدرجة المطلوبة من دايت <span class="ltr"><span class="ltr">2026/1</span></span> هي <span class="em ltr">444</span>.</dd>
-          <dt>المكان والمواعيد</dt><dd><span class="ltr">3</span> مرات في السنة، في بريطانيا ومراكز دولية، ومن دايت <span class="ltr"><span class="ltr">2026/02</span></span> الامتحان بيتعقد داخل المراكز. الدايت الجاي المتاح للحجز هو <span class="em"><span class="ltr">7</span> يوليو <span class="ltr">2027</span></span>، والتقديم عليه من <span class="ltr">20</span> لـ <span class="ltr">27</span> أبريل <span class="ltr">2027</span>.</dd>
-        </dl>
-      </div>
-
-      <div class="stage">
-        <div class="hd"><span class="tag">PACES</span><h3>الامتحان السريري</h3></div>
-        <p class="goal">آخر مرحلة، وبتتقاس فيها المهارة السريرية على مرضى حقيقيين أو ممثلين مدربين.</p>
-        <dl class="spec">
-          <dt>نوع الامتحان</dt><dd>امتحان سريري في مستشفى أو مركز مهارات: <span class="em"><span class="ltr">5</span> محطات</span> و<span class="ltr">8</span> مقابلات مرضى، وفي كل محطة مُمتحنان مستقلان بيقيّموا <span class="ltr">7</span> مهارات أساسية.</dd>
-          <dt>المدة</dt><dd>نصف يوم. <span class="ltr">20</span> دقيقة لكل محطة، و<span class="ltr">5</span> دقايق بين كل محطة واللي بعدها.</dd>
-          <dt>طريقة النجاح</dt><dd>لازم تجيب <span class="em ltr">126</span> درجة إجمالًا، <b>وحد أدنى في كل مهارة لوحدها</b>: <span class="ltr">A 16</span>، <span class="ltr">B 14</span>، <span class="ltr">C 11</span>، <span class="ltr">D 15</span>، <span class="ltr">E 20</span>، <span class="ltr">F 10</span>، <span class="ltr">G 28</span>.</dd>
-          <dt>المكان والمواعيد</dt><dd><span class="ltr">3</span> مرات في السنة، وكل دايت بيتم على فترة أسابيع مش يوم واحد. فيه مراكز في بريطانيا وخارجها، ومنها <b>القاهرة والإسكندرية</b>. دايت القاهرة القادم في <span class="ltr">30</span> يناير – <span class="ltr">4</span> فبراير <span class="ltr">2027</span>، والدايت اللي بعده التقديم عليه بيفتح <span class="ltr">9</span> فبراير <span class="ltr">2027</span> وفترة الامتحان من أواخر مايو لأغسطس <span class="ltr">2027</span>.</dd>
-          <dt>شرط الدخول</dt><dd>النجاح في <span class="ltr">Part 1</span>، وبعد كده <span class="ltr">Part 2 Written</span> و<span class="ltr">PACES</span> ممكن تتأخدوا بأي ترتيب، أو في نفس فترة الامتحانات.</dd>
-        </dl>
-      </div>
-
-      <div class="callout">
-        <h4>الدرجة المطلوبة مش رقم ثابت</h4>
-        <p>مفيش نسبة صح ثابتة بتعدي بيها. الدرجة بتتظبط لكل امتحان بمعادلة إحصائية عشان تفضل نفس الصعوبة من دايت للتاني، والمطلوب للنجاح بيراجَع كل 3 سنين. الأرقام المكتوبة فوق <bdi><bdi>(450 و 444 و 126)</bdi></bdi> هي السارية من دايت <span class="ltr"><span class="ltr">2026/1</span></span>، والمراجعة الجاية في <span class="ltr">2028</span>.</p>
-      </div>
-
-      <div class="callout">
-        <h4>عدد المحاولات</h4>
-        <p>شرط الـ 7 سنين اللي كان بيحدد مدة إكمال الزمالة بعد Part 1 اتشال. اللي باقي هو حد أقصى <b>6 محاولات</b> في أي جزء من الامتحان، ولو وصلت للحد ده من غير نجاح مش هتقدر تكمل.</p>
-      </div>
-
-      <div class="src">
-        المصادر الرسمية (اتأكدت منها بنفسي):
-        <a href="https://www.thefederation.uk/examinations/part-1" target="_blank" rel="noopener">Part 1</a> ·
-        <a href="https://www.thefederation.uk/examinations/part-1/format" target="_blank" rel="noopener">Part 1 format</a> ·
-        <a href="https://www.thefederation.uk/examinations/part-2" target="_blank" rel="noopener">Part 2</a> ·
-        <a href="https://www.thefederation.uk/examinations/paces" target="_blank" rel="noopener">PACES</a> ·
-        <a href="https://www.thefederation.uk/examinations/paces/format" target="_blank" rel="noopener">PACES format</a> ·
-        <a href="https://www.thefederation.uk/examinations/guidance-and-information/pass-marks-explained" target="_blank" rel="noopener">Pass marks explained</a> ·
-        <a href="https://www.thefederation.uk/examinations/part-1/exam-dates-and-fees" target="_blank" rel="noopener">Part 1 dates</a> ·
-        <a href="https://www.thefederation.uk/examinations/paces/exam-dates-and-fees" target="_blank" rel="noopener">PACES dates</a> ·
-        <a href="https://www.thefederation.uk/examinations/part-1/uk-and-international-centres" target="_blank" rel="noopener">Centres</a> ·
-        <a href="https://www.thefederation.uk/examinations/paces/how-apply" target="_blank" rel="noopener">PACES eligibility</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="sec cream" id="course">
-  <div class="wrap">
-    <div class="side">
-      <div class="n">03</div>
-      <h2>الكورس بالتفصيل</h2>
-      <div class="rule"></div>
-    </div>
-    <div class="body">
-      <h3>اللي بتاخده في كورس Part 1</h3>
-      <p>الكورس مش محاضرات وخلاص. ده نظام تحضير كامل من أول يوم لحد دخول الامتحان، وكل جزء فيه متبني على حاجة محددة بتعمله.</p>
-
-      <div class="cgrid">
-        <div class="citem"><div class="num">01</div><h4>25 محاضرة لايف</h4><p>شرح المنهج كامل لايف على <span class="ltr">Zoom</span>، محدَّث على آخر معايير <span class="ltr">RCP</span>.</p></div>
-        <div class="citem"><div class="num">02</div><h4>التسجيلات</h4><p>كل محاضرة بتترفع مسجلة على حسابك خلال 24 ساعة، والتسجيلات متاحة لك سنة كاملة.</p></div>
-        <div class="citem"><div class="num">03</div><h4>المراجعة والـ Recalls</h4><p>محاضرات مخصصة للمراجعة وحل أسئلة الامتحانات السابقة والـ <span class="ltr">Recalls</span>.</p></div>
-        <div class="citem"><div class="num">04</div><h4>امتحانات تجريبية</h4><p>أكثر من 10 امتحانات بتحاكي الامتحان الحقيقي في التوقيت ونوعية الأسئلة.</p></div>
-        <div class="citem"><div class="num">05</div><h4>بنك الأسئلة</h4><p>أكثر من 3,000 سؤال مع الإجابات وشرح لكل سؤال، وأسئلة مخصصة لكل Chapter وQuiz بعد كل محاضرة.</p></div>
-        <div class="citem"><div class="num">06</div><h4>خطة مذاكرة مخصصة</h4><p>الـ <span class="ltr">Account Manager</span> بيبني معاك خطة على حسب شغلك وموعد امتحانك، وبيتابع التزامك خطوة بخطوة.</p></div>
-        <div class="citem"><div class="num">07</div><h4>المتابعة والمجموعات</h4><p>اختبارات قصيرة بعد كل شابتر لقياس الاستيعاب، ومجتمع دراسي وجروب مناقشات تحت إشراف مباشر.</p></div>
-        <div class="citem"><div class="num">08</div><h4>دعم حجز الامتحان</h4><p>فريق متخصص بيمشي معاك في خطوات التسجيل ورفع الأوراق المطلوبة للامتحان.</p></div>
-      </div>
-
-      <h4>المنهج اللي بتغطيه المحاضرات</h4>
-      <div class="topics">
-        <span>Endocrinology &amp; Diabetes</span><span>Rheumatology</span><span>Cardiology</span>
-        <span>Neurology</span><span>Ophthalmology &amp; Cranial Nerves</span><span>Nephrology &amp; Electrolytes</span>
-        <span>Chest</span><span>GIT</span><span>Haematology</span><span>Infection</span>
-        <span>Dermatology &amp; Toxicology</span><span>Psychiatry &amp; Pharmacology</span>
-        <span>Clinical Science &amp; Revision</span>
-      </div>
-
-      <div class="strip">
-        <div><b>كتاب CoNNect MRCP</b><small>ملخص المنهج من إعداد المحاضر</small></div>
-        <div><b>تطبيق Connect</b><small>كل المحاضرات والتسجيلات على حسابك</small></div>
-        <div><b>جروب مع المحاضر</b><small>مناقشات وأسئلة بعد كل Chapter</small></div>
-        <div><b>محاضرة تجريبية</b><small>اطلب سماع محاضرة قبل الاشتراك</small></div>
-      </div>
-      <p class="note" style="margin-top:14px">ملاحظة: عدد المحاضرات المكتوب على الصفحة هو 25، وهو الرقم اللي في محتوى الكورس الرسمي.</p>
-    </div>
-  </div>
-</section>
-
-<section class="sec" id="instructor">
-  <div class="wrap">
-    <div class="side">
-      <div class="n">04</div>
-      <h2>المحاضر ونماذج النجاح</h2>
-      <div class="rule"></div>
-    </div>
-    <div class="body">
-      <h3>مين بيدرّس، ومين نجح معاه</h3>
-      <div class="pq">
-        <article class="qvc">
-          <div class="vwrap" id="vwrap">
-            <div class="vposter" id="vposter" data-vid="VLFPicF8HsI">
-              <img src="https://i.ytimg.com/vi/VLFPicF8HsI/maxresdefault.jpg" alt="قصة نجاح د. تسنيم في MRCP" width="320" height="180" loading="lazy" decoding="async">
-              <span class="qvbadge ltr">MRCP</span>
-              <span class="play" aria-hidden="true"><i></i></span>
-              <span class="cap">د. تسنيم: تجربتها مع كورس MRCP في Connect Academy</span>
-            </div>
-          </div>
-          <div class="qvbody">
-            <p><b>د. تسنيم</b> نجحت في <span class="ltr">MRCP</span>. بتقول إن محاضرات كونكت أدتها الأساس اللي احتاجته، وإن قصص نجاح المجموعة خلّتها تتأكد إن الحلم ممكن.</p>
-            <a class="qvlink" href="https://www.youtube.com/watch?v=VLFPicF8HsI" target="_blank" rel="noopener">شاهد شهادتها كاملة
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
-            </a>
-          </div>
-        </article>
-        <article class="qblk">
-          <span class="mk">”</span>
-          <p class="ltr" style="text-align:left;direction:ltr">Very decent people with an extremely organized schedule and great doctors mashAllah</p>
-          <div class="who">
-            <span class="av">A</span>
-            <span><b class="ltr">Areeg Osama Al Shaarawy</b><em>طبيبة · تقييم على صفحة كونكت</em></span>
-          </div>
-        </article>
-      </div>
-      <div class="instr">
-        <span class="ph">SN</span>
-        <span><b>د. شريف نجم</b><span class="sub">محاضر كورسات <span class="ltr">MRCP Part 1 &amp; Part 2</span></span><span class="sub"><span class="ltr">Examiner</span> في الزمالة</span></span>
-        <span class="side">محاضرات لايف + جروب واتساب مباشر مع المحاضر</span>
-      </div>
-      <div class="stats">
-        <div><b class="ltr">+95%</b><small>نسبة نجاح تتجاوز</small></div>
-        <div><b class="ltr">+14</b><small>سنة خبرة في التدريب</small></div>
-        <div><b class="ltr">25</b><small>محاضرة في الكورس</small></div>
-        <div><b class="ltr">200</b><small>سؤال في الامتحان</small></div>
-      </div>
-            <div class="mocks"><b><span class="ltr">Mock Exams</span> على منصة Connect:</b> 10 امتحانات تجريبية · <span class="ltr">100 SBA</span> لكل ورقة · <span class="ltr">180</span> دقيقة لكل ورقة — <a href="https://mock.nishany.com/" target="_blank" rel="noopener">جرّبها من هنا</a></div>
-    </div>
-  </div>
-</section>
-
-<section class="bonus" id="bonus">
-  <div class="wrap">
-    <div class="bcard">
-      <div class="bribbon">
-        <span class="badge">BONUS</span>
-        <span>هديتين مجانًا عند الاشتراك</span>
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="8" width="18" height="13" rx="2"/><path d="M3 12h18M12 8v13"/><path d="M12 8S10.5 3.5 8 3.5A2.5 2.5 0 0 0 8 8M12 8s1.5-4.5 4-4.5A2.5 2.5 0 0 1 16 8"/></svg>
-      </div>
-      <div class="brow">
-        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4.5" width="18" height="15" rx="2.5"/><path d="M7.5 9h9M7.5 13h5"/></svg></div>
-        <div>
-          <h4>بنك أسئلة تفاعلي</h4>
-          <div class="en">INTERACTIVE QUESTION BANK</div>
-          <p>أكثر من 3,000 سؤال تفاعلي مع الإجابات وشرح لكل سؤال، وأسئلة مخصصة لكل Chapter وQuiz بعد كل محاضرة.</p>
-          <div class="chipsrow"><span>+3,000 سؤال</span><span>Explanations</span><span>Chapter Quizzes</span></div>
-        </div>
-      </div>
-      <div class="brow">
-        <div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/><path d="M9.5 10.5l2 2 3.5-3.5"/></svg></div>
-        <div>
-          <h4>Crash Course</h4>
-          <div class="en">RECALLS &amp; PAST QUESTIONS</div>
-          <p>كورس مسجل لحل الـ Recalls وأسئلة السنوات السابقة، مع تكتيكات التعامل مع الأسئلة وإدارة الوقت داخل الامتحان.</p>
-          <div class="chipsrow"><span>Recalls</span><span>أسئلة السنوات السابقة</span><span>تكتيكات الأسئلة</span></div>
-        </div>
-      </div>
-      <div class="bfoot">الهديتان جزء من الباقة الكاملة ولا تحتاج أي رسوم إضافية.</div>
-    </div>
-  </div>
-</section>
-
-<section class="sec" id="faq">
-  <div class="wrap">
-    <div class="side">
-      <div class="n">05</div>
-      <h2>أسئلة شائعة</h2>
-      <div class="rule"></div>
-    </div>
-    <div class="body">
-      <h3>الأسئلة اللي بتتكرر</h3>
-      <details open>
-        <summary>الكورس بيغطي Part 1 بس؟</summary>
-        <div class="a">أيوه، الكورس اللي بتفاصيله فوق مخصص لـ Part 1. المراحل التانية <bdi>(Part 2 و PACES)</bdi> ليها مسارات منفصلة، وكورس المراجعة بيتاخد لوحده كمان.</div>
-      </details>
-      <details>
-        <summary>لو فاتتني محاضرة؟</summary>
-        <div class="a">كل محاضرة بتترفع مسجلة على حسابك خلال 24 ساعة، والتسجيلات متاحة لك سنة كاملة، فتقدر تسمعها في أي وقت وبأي عدد من المرات.</div>
-      </details>
-      <details>
-        <summary>إيه الفرق بين Part 1 و Part 2؟</summary>
-        <div class="a">الاتنين تحريري محوسب: ورقتان و200 سؤال و3 ساعات لكل ورقة. الفرق إن أسئلة Part 2 بتشمل صور وبتقيس القرار السريري والتعامل مع الحالة أكتر، وشرطه إنك تكون نجحت في Part 1 الأول.</div>
-      </details>
-      <details>
-        <summary>الامتحان بيتعقد فين في مصر؟</summary>
-        <div class="a">القاهرة مركز معتمد لـ Part 1. وامتحان PACES ليه مركزين في مصر: القاهرة والإسكندرية.</div>
-      </details>
-      <details>
-        <summary>الامتحان كام مرة في السنة؟</summary>
-        <div class="a">Part 1 و Part 2 بيتعقدوا 3 مرات في السنة، و PACES كمان 3 مرات بس على فترة أسابيع مش يوم واحد. التقديم بيكون في فترة قصيرة قبل الامتحان بفترة، ومواعيد كل دايت بتنزل على موقع <span class="ltr">thefederation.uk</span>.</div>
-      </details>
-      <details>
-        <summary>إزاي أحجز الامتحان؟</summary>
-        <div class="a">فيه فريق في Connect بيتابع معاك خطوات التسجيل ورفع الأوراق المطلوبة، عشان الإجراءات تخلص من غير تعطيل.</div>
-      </details>
-      <details>
-        <summary>أنا لسه بادئ، ينفع أشترك؟</summary>
-        <div class="a">Part 1 بيتاح ليك بعد 12 شهر خبرة على الأقل من التخرج. والكورس نفسه مبني على المنهج من أوله، فلو لسه في أول سنة تقدر تبدأ تحضير وتدخل الامتحان في أول دايت متاح ليك.</div>
-      </details>
-      <details>
-        <summary>الدرجة المطلوبة للنجاح كام؟</summary>
-        <div class="a">مفيش عدد ثابت من الإجابات الصح. الدرجة بتتحسب بمعادلة إحصائية وبتطلع كـ scaled score، والمطلوب من دايت <span class="ltr">2026/1</span> هو 450 في Part 1 و444 في Part 2، و126 في PACES مع حد أدنى في كل مهارة.</div>
-      </details>
-    </div>
-  </div>
-</section>
-
-<section class="final" id="cta">
-  <div class="wrap">
-    <div>
-      <h2>ابدأ من أول محاضرة، وامشي لحد يوم الامتحان</h2>
-      <p>سجّل بياناتك وفريق Connect هيتواصل معاك على واتساب، أو كلّمنا على طول واختار مسارك.</p>
-      <a href="#" class="btn btn-wa js-wa">كلمنا على واتساب</a>
-      <a href="mailto:info@connectmedical.academy" class="btn btn-ghost" style="margin-inline-start:8px">راسلنا بالإيميل</a>
-    </div>
-    <form class="lead" id="leadForm" novalidate>
-      <h3>سجّل بياناتك</h3>
-      <p class="s">الاسم، رقم الواتساب، والمسار اللي يهمك.</p>
-      <div class="f"><label for="nm">الاسم بالكامل</label><input id="nm" name="name" type="text" placeholder="اكتب اسمك" autocomplete="name" required></div>
-      <div class="f"><label for="ph">رقم الموبايل (واتساب)</label><input id="ph" name="phone" type="tel" inputmode="tel" placeholder="+20 10 0000 0000" autocomplete="tel" required></div>
-      <div class="f"><label for="cr">المسار المطلوب</label>
-        <select id="cr" name="course">
-          <option value="MRCP Part 1" selected>MRCP Part 1</option>
-          <option value="MRCP Part 2">MRCP Part 2</option>
-          <option value="MRCP PACES">MRCP PACES</option>
-          <option value="MRCP Revision">MRCP Revision</option>
-        </select>
-      </div>
-      <button type="submit" class="btn btn-gold">أرسل على واتساب</button>
-      <div class="ok" id="okMsg">تمام، فتحنا لك واتساب برسالة فيها بياناتك.</div>
-    </form>
   </div>
 </section>
 
@@ -784,54 +511,10 @@ details[open] .pkchev{transform:rotate(180deg)}
     </div>
   </div>
 </footer>
-
 <div class="mbar">
-  <a href="#" class="btn btn-wa js-wa">واتساب</a>
-  <a href="#cta" class="btn btn-gold">سجّل بياناتك</a>
+  <a href="https://wa.me/201002551052?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D8%BA%D8%A8%20%D9%81%D9%8A%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D9%81%D8%B3%D8%A7%D8%B1%20%D8%B9%D9%86%20%D9%83%D9%88%D8%B1%D8%B3%D8%A7%D8%AA%20Connect%20Academy." target="_blank" rel="noopener" class="btn btn-wa">واتساب</a>
+  <a href="#specs" class="btn btn-gold">التخصصات</a>
 </div>
 
-<script>
-const WA_NUMBER = "201002551052";
-const CAMPAIGN = "mrcp-part1-detail";
-const MESSAGES = {
-  main: "السلام عليكم، أرغب في الاستفسار عن كورس MRCP Part 1 مع Connect Academy."
-};
-function waLink(extra){
-  const ref = "(من صفحة MRCP التفصيلية، حملة " + CAMPAIGN + ")";
-  const body = (extra ? extra + "\n\n" : "") + MESSAGES.main + "\n\n" + ref;
-  return "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(body);
-}
-document.querySelectorAll(".js-wa").forEach(function(a){
-  a.href = waLink(); a.target = "_blank"; a.rel = "noopener";
-});
-
-/* فيديو: بيشتغل بس لما تتضغط عليه */
-const poster = document.getElementById("vposter");
-if (poster){
-  poster.addEventListener("click", function(){
-    const id = poster.dataset.vid;
-    const wrap = document.getElementById("vwrap");
-    wrap.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + id +
-      '?rel=0&autoplay=1" title="تجربة د. تسنيم" allow="accelerometer;autoplay;clipboard-write;encrypted-media;gyroscope;picture-in-picture" allowfullscreen></iframe>';
-  });
-}
-
-/* الفورم */
-const form = document.getElementById("leadForm");
-form.addEventListener("submit", function(e){
-  e.preventDefault();
-  const nm = form.name.value.trim(), ph = form.phone.value.trim(), co = form.course.value;
-  if (!nm || !ph){
-    [form.name, form.phone].forEach(function(f){ if(!f.value) f.style.borderColor = "#c0392b"; });
-    return;
-  }
-  const details = "السلام عليكم، أرغب في الاشتراك في " + co + ".\nالاسم: " + nm + "\nالموبايل (واتساب): " + ph;
-  document.getElementById("okMsg").classList.add("show");
-  window.open(waLink(details), "_blank", "noopener");
-});
-form.querySelectorAll("input,select").forEach(function(f){
-  f.addEventListener("input", function(){ f.style.borderColor = ""; });
-});
-</script>
 </body>
 </html>
