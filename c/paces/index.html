@@ -745,12 +745,12 @@ details[open] .pkchev{transform:rotate(180deg)}
 
 <script>
 const WA_NUMBER = "201002551052";
-const CAMPAIGN = "mrcp-part1-detail";
+const CAMPAIGN = "paces-detail";
 const MESSAGES = {
-  main: "السلام عليكم، أرغب في الاستفسار عن كورس MRCP Part 1 مع Connect Academy."
+  main: "السلام عليكم، أرغب في الاستفسار عن كورس PACES مع Connect Academy."
 };
 function waLink(extra){
-  const ref = "(من صفحة MRCP التفصيلية، حملة " + CAMPAIGN + ")";
+  const ref = "(من صفحة PACES التفصيلية، حملة " + CAMPAIGN + ")";
   const body = (extra ? extra + "\n\n" : "") + MESSAGES.main + "\n\n" + ref;
   return "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(body);
 }
